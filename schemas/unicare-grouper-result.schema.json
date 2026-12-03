@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/unicare-grouper-result.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "ok": {
+      "const": true
+    },
+    "system": {
+      "enum": [
+        "DRG",
+        "DIP"
+      ]
+    },
+    "status": {
+      "enum": [
+        "grouped",
+        "ungrouped",
+        "excluded",
+        "invalid_input",
+        "insufficient_data",
+        "ambiguous"
+      ]
+    },
+    "group": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "candidates": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "reason_codes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_paths": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "trace": {
+      "type": "array"
+    },
+    "trace_truncated": {
+      "type": "boolean"
+    },
+    "execution_mode": {
+      "enum": [
+        "research",
+        "production"
+      ]
+    },
+    "package_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifact_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "backend": {
+      "const": "openchs"
+    },
+    "hierarchy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mdc": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adrg": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "required": [
+    "ok",
+    "system",
+    "status",
+    "group",
+    "candidates",
+    "reason_codes",
+    "missing_paths",
+    "trace",
+    "trace_truncated",
+    "execution_mode",
+    "package_revision",
+    "artifact_hash",
+    "backend"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "grouped"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "group": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "group": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "system": {
+            "const": "DIP"
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "required": [
+            "hierarchy"
+          ]
+        }
+      }
+    }
+  ]
+}

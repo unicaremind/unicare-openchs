@@ -1,0 +1,29 @@
+{
+  "approval_id": "owner-approval-2026-09-13",
+  "status": "authorized_for_review",
+  "approved_by": "project-owner",
+  "approved_at": "2026-09-13",
+  "scope": "continue formal compiler, semantic decision review, and production-readiness work",
+  "does_not_mean": "unverified workbook semantics, code dictionaries, or grouping outcomes are certified",
+  "production_ready": false,
+  "policy_confirmations": [
+    {
+      "confirmed_at": "2026-09-18",
+      "scope": "ICD-11-MMS-CN owner-approved snapshot materialization",
+      "decisions": [
+        "retain dotted-base and ordered-level-marker parent edges as multi-parent candidates",
+        "retain non-valid-code rows as hierarchy nodes but not directly billable codes",
+        "treat extension markers as literal catalog codes",
+        "keep postcoordination expressions unsplit pending explicit semantics",
+        "bind the diagnosis dictionary to the owner-confirmed workbook SHA-256 snapshot"
+      ],
+      "does_not_mean": "official release/effective-date metadata, redistribution license, DRG/DIP compatibility, or production certification",
+      "production_ready": false,
+      "content_binding": {
+        "workbook_sha256": "a085793294b8c321c069d3767b24e85b70d4374c1892c22ed92a5c9e27e274a8",
+        "catalog_canonical_sha256": "521f555b5cba41ce7b891091f472f425b6b860232c1d02ade10194a55ca7f7e6",
+        "edges_canonical_sha256": "8e443c566ad6ffd680ce6ecdd23b5b9a1a1d09b8cfd2372f613c339b91764ddf"
+      }
+    }
+  ]
+}

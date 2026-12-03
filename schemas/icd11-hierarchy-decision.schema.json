@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/icd11-hierarchy-decision.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source_sha256", "batch_id", "parent", "child", "source_coordinates", "status"],
+  "properties": {
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "batch_id": {"type": "string", "pattern": "^L[1-5]-\\S+-[0-9]{3}$"},
+    "parent": {"type": "string", "minLength": 1},
+    "child": {"type": "string", "minLength": 1},
+    "source_coordinates": {"type": "string", "pattern": "\\S"},
+    "basis": {"enum": ["ordered_level_marker", "ordered_marker_scope", "dotted_base_candidate"]},
+    "status": {"enum": ["pending", "approved", "rejected", "needs_evidence"]},
+    "reviewer": {"type": "string", "pattern": "\\S"},
+    "evidence": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "\\S"}},
+    "rationale": {"type": "string", "pattern": "\\S"}
+  },
+  "allOf": [{
+    "if": {"properties": {"status": {"enum": ["approved", "rejected", "needs_evidence"]}}},
+    "then": {"required": ["reviewer", "evidence", "rationale"]}
+  }]
+}

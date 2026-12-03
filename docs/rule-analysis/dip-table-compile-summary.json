@@ -1,0 +1,36 @@
+{
+  "status": "draft",
+  "production_ready": false,
+  "source_cells_verified": true,
+  "source_sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+  "audit_rows_sha256": "b09e63b51ce278dd311067ab41ef669f6754793e6b31e9f06dbf49c6ef0ebf8e",
+  "policy_sha256": "1faebd67571a2f6a684009ace5e2840c8b977d85ff903d3f92f9435384fd25bd",
+  "source_rows": 4993,
+  "lowered_candidates": 1735,
+  "not_lowered": 3258,
+  "counts_by_sheet": {
+    "二、并项规则下的核心病种": {
+      "S_DIP_BLANK_PROCEDURE": 1275,
+      "E_MIXED_PRECEDENCE": 23,
+      "lowered_candidate": 427
+    },
+    "四、基础规则下的核心病种": {
+      "S_DIP_BLANK_PROCEDURE": 1960,
+      "lowered_candidate": 1308
+    }
+  },
+  "ledger_sha256": "61f928e9385b186163cc0679e93f3e2f237e3be6c478678e5959d26b2a344bab",
+  "independent_golden_cases": 0,
+  "implementation_sha256": {
+    "scripts/dip_table_compiler.py": "aec9e6814578bbfb1c906dd8f6297568e12bb57e6435dc03f95d63e9834c751d",
+    "scripts/rule_syntax.py": "31bbd18ea7d65fb51e394c86b428d7b834607d96e306f9da5dc559a2a25ceaad",
+    "scripts/profile_dip_tables.py": "11b6aba557a06abe2d66be690bd70f621eb3fa1cb00b8b33eb746a3ad529111e",
+    "schemas/dip-table-policy.schema.json": "7565fb4ce601363d94c42b37d36a6c66b1d2174ea81a512622495157293384a6",
+    "schemas/rule-ir.schema.json": "a05a8840f6c32fe80e981088800fa8c1e5bf5661e6e74953d797fb10f16377d9"
+  },
+  "limitations": [
+    "Only basic and merged core tables are counted.",
+    "Lowered candidates require dictionary binding and semantic review before execution.",
+    "No eligibility rules, official combination identifiers or clinical accuracy certification."
+  ]
+}

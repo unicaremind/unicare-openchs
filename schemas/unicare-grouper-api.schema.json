@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/unicare-grouper-api.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "system": {"enum": ["DRG", "DIP"]},
+    "package_revision": {"type": "string", "minLength": 1},
+    "artifact_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "dictionary_systems": {"$ref": "#/$defs/identity"},
+    "dictionary_versions": {"$ref": "#/$defs/identity"},
+    "case": {"type": "object"},
+    "context": {"type": ["object", "null"]},
+    "mode": {"enum": ["research", "production"]},
+    "trace_limit": {"type": "integer", "minimum": 0, "maximum": 1000}
+  },
+  "required": ["system", "package_revision", "artifact_hash", "dictionary_systems", "dictionary_versions", "case", "mode"],
+  "$defs": {
+    "identity": {
+      "type": "object", "additionalProperties": false,
+      "properties": {"diagnosis": {"type": "string", "minLength": 1}, "procedure": {"type": "string", "minLength": 1}},
+      "required": ["diagnosis", "procedure"]
+    }
+  }
+}

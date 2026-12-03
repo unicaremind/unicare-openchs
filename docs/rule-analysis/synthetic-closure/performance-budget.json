@@ -1,0 +1,7 @@
+{
+  "format_version": "synthetic-performance-budget-1",
+  "status": "test_only",
+  "limits": {"case_bytes": 1048576, "batch_rows": 1000, "trace_events": 100, "wall_seconds": 120, "memory_bytes": 1073741824},
+  "checks": ["bounded_input", "bounded_trace", "worker_timeout", "worker_memory", "deterministic_replay"],
+  "production_ready": false
+}

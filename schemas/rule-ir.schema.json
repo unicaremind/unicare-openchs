@@ -1,0 +1,540 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/rule-ir.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "dsl_version": {
+      "const": "0.1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "system": {
+      "enum": [
+        "DRG",
+        "DIP"
+      ]
+    },
+    "phase": {
+      "type": "string",
+      "minLength": 1
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "parent": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "when": {
+      "$ref": "#/$defs/expression"
+    },
+    "action": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "candidate",
+            "exclude",
+            "derive_fact"
+          ]
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "type",
+        "target"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "workbook": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sheet": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cells": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]+[1-9][0-9]*$"
+          }
+        }
+      },
+      "required": [
+        "sha256",
+        "workbook",
+        "sheet",
+        "cells"
+      ]
+    }
+  },
+  "required": [
+    "dsl_version",
+    "id",
+    "system",
+    "phase",
+    "priority",
+    "parent",
+    "when",
+    "action",
+    "source"
+  ],
+  "$defs": {
+    "expression": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "is_empty"
+            },
+            "field": {
+              "enum": [
+                "principal_procedure",
+                "secondary_procedures",
+                "all_procedures"
+              ]
+            }
+          },
+          "required": [
+            "op",
+            "field"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "literal"
+            },
+            "value": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "op",
+            "value"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "enum": [
+                "all",
+                "any"
+              ]
+            },
+            "args": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/expression"
+              }
+            }
+          },
+          "required": [
+            "op",
+            "args"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "not"
+            },
+            "arg": {
+              "$ref": "#/$defs/expression"
+            }
+          },
+          "required": [
+            "op",
+            "arg"
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "op": {
+                  "enum": [
+                    "eq",
+                    "lt",
+                    "lte",
+                    "gt",
+                    "gte"
+                  ]
+                },
+                "field": {
+                  "enum": [
+                    "age",
+                    "age_days",
+                    "birth_weight"
+                  ]
+                },
+                "value": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "op",
+                "field",
+                "value"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "op": {
+                  "enum": [
+                    "eq"
+                  ]
+                },
+                "field": {
+                  "enum": [
+                    "drg.cc",
+                    "drg.mcc",
+                    "dip.conservative_eligible"
+                  ]
+                },
+                "value": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "op",
+                "field",
+                "value"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "op": {
+                  "enum": [
+                    "eq"
+                  ]
+                },
+                "field": {
+                  "enum": [
+                    "sex"
+                  ]
+                },
+                "value": {
+                  "enum": [
+                    "male",
+                    "female",
+                    "other"
+                  ]
+                }
+              },
+              "required": [
+                "op",
+                "field",
+                "value"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "op": {
+                  "enum": [
+                    "eq"
+                  ]
+                },
+                "field": {
+                  "enum": [
+                    "principal_diagnosis",
+                    "principal_procedure"
+                  ]
+                },
+                "value": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^\\S+$"
+                }
+              },
+              "required": [
+                "op",
+                "field",
+                "value"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "enum": [
+                "in_set",
+                "any_in_set"
+              ]
+            },
+            "field": {
+              "enum": [
+                "principal_diagnosis",
+                "principal_procedure",
+                "secondary_diagnoses",
+                "all_diagnoses",
+                "secondary_procedures",
+                "all_procedures"
+              ]
+            },
+            "set": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "op",
+            "field",
+            "set"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "op": {
+                    "const": "in_set"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "field": {
+                    "enum": [
+                      "principal_diagnosis",
+                      "principal_procedure"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "op": {
+                    "const": "any_in_set"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "field": {
+                    "enum": [
+                      "secondary_diagnoses",
+                      "all_diagnoses",
+                      "secondary_procedures",
+                      "all_procedures"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "all_codes_present"
+            },
+            "field": {
+              "enum": [
+                "secondary_diagnoses",
+                "all_diagnoses",
+                "secondary_procedures",
+                "all_procedures"
+              ]
+            },
+            "codes": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128,
+                "pattern": "^\\S+$"
+              }
+            }
+          },
+          "required": [
+            "op",
+            "field",
+            "codes"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "code_descendant_of"
+            },
+            "field": {
+              "enum": [
+                "principal_diagnosis",
+                "secondary_diagnoses",
+                "all_diagnoses",
+                "principal_procedure",
+                "secondary_procedures",
+                "all_procedures"
+              ]
+            },
+            "code": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^\\S+$"
+            },
+            "dictionary": {
+              "enum": [
+                "diagnosis",
+                "procedure"
+              ]
+            }
+          },
+          "required": [
+            "op",
+            "field",
+            "code",
+            "dictionary"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "dictionary": {
+                    "const": "diagnosis"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "field": {
+                    "enum": [
+                      "principal_diagnosis",
+                      "secondary_diagnoses",
+                      "all_diagnoses"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "dictionary": {
+                    "const": "procedure"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "field": {
+                    "enum": [
+                      "principal_procedure",
+                      "secondary_procedures",
+                      "all_procedures"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "count_intersection"
+            },
+            "field": {
+              "enum": [
+                "principal_diagnosis",
+                "secondary_diagnoses",
+                "all_diagnoses",
+                "principal_procedure",
+                "secondary_procedures",
+                "all_procedures",
+                "age",
+                "age_days",
+                "birth_weight",
+                "sex",
+                "drg.cc",
+                "drg.mcc"
+              ]
+            },
+            "set": {
+              "type": "string",
+              "minLength": 1
+            },
+            "comparison": {
+              "enum": [
+                "eq",
+                "lt",
+                "lte",
+                "gt",
+                "gte"
+              ]
+            },
+            "value": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "count_mode": {
+              "enum": [
+                "unique_codes",
+                "occurrences"
+              ]
+            }
+          },
+          "required": [
+            "op",
+            "field",
+            "set",
+            "comparison",
+            "value",
+            "count_mode"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "review_date": "2026-09-15",
+  "source_package_sha256": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95",
+  "reference_engine_sha256": "606c42a67bbdcd8e66c53f066b7611e8420ed39956cf7a35cb05e9ec0df9098e",
+  "cases_total": 1645,
+  "matches": 1639,
+  "differences": 6,
+  "independent_gold_standard": false,
+  "decisions": [
+    {"key":"MDCC_CQY_CD19","case_ids":["witness-00190","witness-00191","witness-00192"],"openchs":["grouped","CD19"],"reference":["ambiguous","CQY"],"source_evidence":["DRG!A110:F116","ADRG!A72:E72"],"classification":"semantic_policy_difference","action":"pending_business_review","safe_change":false},
+    {"key":"MDCW_WQY_WR2","case_ids":["witness-01474","witness-01475","witness-01476"],"openchs":["ambiguous","WQY"],"reference":[["grouped","WR25"],["grouped","WR23"]],"source_evidence":["ADRG!A516:E516","DRG!A825:F828"],"classification":"routing_and_terminal_policy_difference","action":"pending_business_review","safe_change":false}
+  ],
+  "do_not_do":["Do not change all QY outcomes to grouped.","Do not change all QY outcomes to ambiguous.","Do not reorder rules to match one reference implementation.","Do not replace official XLSX sets with OpenDRG arrays without a versioned decision."]
+}

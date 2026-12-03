@@ -1,0 +1,26 @@
+{
+  "approval_id": "dip-semantic-approval-pending-2026-09-19",
+  "system": "DIP",
+  "status": "pending",
+  "scope": "DIP package semantic meaning, operation treatment, eligibility, auxiliary tables, and mixed expressions",
+  "source_policy": {
+    "xlsx_authoritative": true,
+    "pdf_corroborative_only": true,
+    "candidate_packet": "dip-independent-golden-intake"
+  },
+  "required_approvals": [
+    "clinical_business_semantics_owner",
+    "coding_policy_owner",
+    "release_authority"
+  ],
+  "reviewer_ids": [],
+  "approved_at": null,
+  "decision_hash": null,
+  "production_ready": false,
+  "blocking_reasons": [
+    "operation dispositions are not fully approved",
+    "mixed expressions require formal precedence decisions",
+    "independent golden outcomes are not adjudicated",
+    "official effective version and redistribution terms are not bound"
+  ]
+}

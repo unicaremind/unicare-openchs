@@ -1,0 +1,22 @@
+# Headless service template. Connect the SDK caller to the same private network.
+name: openchs-unicare
+services:
+  openchs-grouper:
+    image: ${OPENCHS_API_REPOSITORY:?Set the published API repository}@sha256:${OPENCHS_API_DIGEST:?Set the verified API image digest without sha256 prefix}
+    environment:
+      OPENCHS_FACT_PROVIDERS: ${OPENCHS_FACT_PROVIDERS:-}
+    volumes:
+      - type: bind
+        source: ${OPENCHS_PACKAGE_DIR:?Set an absolute path to an executable rule package}
+        target: /rules
+        read_only: true
+        bind:
+          create_host_path: false
+    networks: [unicare]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+networks:
+  unicare:
+    external: true
+    name: ${UNICARE_OPENCHS_NETWORK:?Set the existing private network shared with SDK callers}

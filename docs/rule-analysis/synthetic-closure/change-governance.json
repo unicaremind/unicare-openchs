@@ -1,0 +1,9 @@
+{
+  "format_version": "synthetic-change-governance-1",
+  "status": "test_only",
+  "version_axes": ["engine", "dsl", "case_schema", "rules", "dictionary", "package_revision"],
+  "required_checks": ["artifact_diff", "case_replay", "approval_record", "four_eyes_review", "rollback_target"],
+  "signature_required": true,
+  "production_registry_accepts": false,
+  "production_ready": false
+}

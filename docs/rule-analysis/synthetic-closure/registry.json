@@ -1,0 +1,18 @@
+{
+  "format_version": "synthetic-registry-1",
+  "status": "test_only",
+  "registry_revision": "synthetic-2026-09-19",
+  "artifact_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "signature": {
+    "scheme": "sha256-dev-only",
+    "value": "synthetic-signature-not-for-production",
+    "key_id": "synthetic-key"
+  },
+  "active": false,
+  "rollback_target": null,
+  "production_ready": false,
+  "limitations": [
+    "No private-key signature or trusted registry is used.",
+    "Atomic deployment, runtime health, audit persistence and rollback are fixture observations only."
+  ]
+}

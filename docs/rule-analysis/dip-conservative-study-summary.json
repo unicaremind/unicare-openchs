@@ -1,0 +1,53 @@
+{
+  "status": "draft",
+  "production_ready": false,
+  "artifact_kind": "research_components",
+  "source_cells_verified": true,
+  "source_sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+  "audit_rows_sha256": "b09e63b51ce278dd311067ab41ef669f6754793e6b31e9f06dbf49c6ef0ebf8e",
+  "base_policy_sha256": "d87efb2f1927daecd6baa1ac63f4ea7ab5ccab237c433be8ed0e7e741a5106d8",
+  "data_sha256": "07a0d6ff6d3877f9f58efeffacf64e282850cd8935dd1d508bb7f88db4540fd5",
+  "procedure_code_system": "unverified",
+  "procedure_code_system_version": "unverified",
+  "code_identity_certified": false,
+  "operation_source_rows": 4111,
+  "action_counts": {
+    "conditional_principal": 7,
+    "conservative": 4017,
+    "restricted_principal": 87
+  },
+  "table_counts": {
+    "E_MIXED_PRECEDENCE": 23,
+    "lowered_candidate": 4970
+  },
+  "file_sha256": {
+    "dip-conservative-data.json": "e6622abd797e69d6fa8eda7c6be10f8edc495ed2c56b3f404a54658700f692cc",
+    "dip-conservative-policy.json": "4c51341c5d566e42880a11d384ab59288d523c61835cee0955103a822ac3054a",
+    "dip-table-policy.json": "873effe3b9498282c27ed7a3b4964f1e6159a2c6bd61ca43d325ab90b6b03ef6"
+  },
+  "independent_golden_cases": 0,
+  "implementation_sha256": {
+    "build_dip_conservative_study.py": "0b74cf8dc25293da0b126b58dba30a470d2e587ef59c0ff120a8642f30f86b74",
+    "dip_conservative.py": "6ef6d9e79220f4c14be55da5f2ff6d2afec5ae6acc866f59a23db083b435693e",
+    "dip_table_compiler.py": "5636b77742838acbb9473f27dedf1d941467db434798c1a98c121c351de6297e",
+    "dip_engine.py": "647f801f3313014e4b017abe489701cb50ee4276b0b1c43b02ea79087ce2c16c",
+    "load_package.py": "d7cf29841f3c94a15d97102ae31835f5e71ec70edbc7d42bb2430c1cd45d0a71",
+    "runtime.py": "e79a5d5c3f9fc6aa816438c00c1773ccb030fa3ac4cf43e64436656785a03b87",
+    "case_adapter.py": "f88725386eaa7a58a7a31830910226ed47028b720122178226fa3b75cba9ea6a",
+    "code_dictionary.py": "b7f057fb48fb672d220f5cfcf26af813323ffc73640225413f3896f505d00a6b"
+  },
+  "schema_sha256": {
+    "medical-case.schema.json": "167b4ba4dcf01cdf6b2c32befbcf5a13f31a2807bb4fa5a9fb55a2e9233d65cf",
+    "dip-conservative-policy.schema.json": "46f83c3b2d6fd90b8c6500f2174b28e5c7632338b7a3bef2dc559a755b5233fc",
+    "rule-ir.schema.json": "c7c541fa1cfa593111fd399b3c041c96a5dfd9b5025f9bffa86545176efb4dcd"
+  },
+  "limitations": [
+    "Not a runnable or production-approved package; dictionary and complete phase graph absent.",
+    "All-procedure scope and exact code matching are explicit research assumptions.",
+    "87 restricted and 7 conditional source actions are not executed as exclusion/reselection.",
+    "Declared operation review blocks unresolved principal restrictions/conditions and missing principal input in incomplete cases; no official disposition is inferred.",
+    "All candidates keep original operations and must share the operation policy source hash; cross-workbook applicability is unsupported.",
+    "Recorded implementation/schema hashes identify selected execution dependencies, not a complete reproducible environment.",
+    "Row/data hashes prove internal binding, not publisher identity or authenticated approval."
+  ]
+}

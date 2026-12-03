@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+      - feature_platform
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  hygiene:
+    name: Open-source hygiene guard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject restricted workbooks and host-specific paths
+        run: |
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            workbooks=$(git ls-files '*.xlsx' '*.xls' '*.pdf' '*.docx')
+            if [ -n "$workbooks" ]; then
+              echo "Restricted workbook/document binaries must not be tracked on main:"
+              echo "$workbooks"
+              exit 1
+            fi
+          fi
+          if git grep -nI -E '/home/ecs-user|/Users/[A-Za-z0-9_.-]+/' -- ':!.github/workflows/ci.yml'; then
+            echo "Host-specific absolute paths must not be committed:"
+            exit 1
+          fi
+
+  test:
+    name: Test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-runtime.txt -r requirements-dev.txt
+      - name: Run unit and contract tests
+        env:
+          PYTHONPATH: scripts:tests
+        run: python -m pytest -q

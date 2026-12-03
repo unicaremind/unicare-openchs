@@ -1,0 +1,25 @@
+{
+  "format_version": "dip-release-registry-1",
+  "registry_revision": "dip-candidate-2026-09-19",
+  "system": "DIP",
+  "status": "candidate",
+  "active": false,
+  "production_ready": false,
+  "package_revision": null,
+  "artifact_hash": null,
+  "independent_golden_cases": 0,
+  "semantic_approval": {
+    "status": "pending",
+    "approval_id": "dip-semantic-approval-pending-2026-09-19"
+  },
+  "deployment_authorization": {
+    "status": "pending",
+    "authorization_id": "dip-deployment-authorization-pending-2026-09-19"
+  },
+  "signature": null,
+  "limitations": [
+    "Candidate registry only; not active and not production eligible.",
+    "It has no trusted signature until an authorized release process signs it.",
+    "Null package identity is intentional until a verified DIP package is published."
+  ]
+}

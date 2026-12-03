@@ -1,0 +1,16 @@
+{
+  "profile_id": "synthetic-closure-profile",
+  "system": "DIP",
+  "version": "synthetic-1",
+  "dictionary_match": "exact",
+  "count_mode": "unique_codes",
+  "unknown_policy": "block",
+  "default_rule_policy": "explicit_last",
+  "entry_policy": "ordered_first_match",
+  "procedure_views": ["original"],
+  "phases": ["early"],
+  "coverage_edges": [],
+  "fact_providers": [],
+  "evidence": ["synthetic-closure-fixture"],
+  "status": "verified"
+}

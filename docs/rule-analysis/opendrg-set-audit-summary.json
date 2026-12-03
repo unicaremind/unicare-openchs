@@ -1,0 +1,438 @@
+{
+  "production_ready": false,
+  "unmatched": 27,
+  "trauma_categories": 9,
+  "items": [
+    {
+      "name": "DI2_RP1",
+      "source_count": 170,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:ece89774e645eec0a763072f73c93bd0edac6508f1c46ff16cad1f9065b1d537",
+          "owners": [
+            "MDCR",
+            "RN1_1",
+            "RN1_2",
+            "RN1_3",
+            "RN1_4",
+            "RP1",
+            "RP5"
+          ],
+          "workbook_only": [],
+          "reference_only": [
+            "C95.700"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI2_RP5",
+      "source_count": 170,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:ece89774e645eec0a763072f73c93bd0edac6508f1c46ff16cad1f9065b1d537",
+          "owners": [
+            "MDCR",
+            "RN1_1",
+            "RN1_2",
+            "RN1_3",
+            "RN1_4",
+            "RP1",
+            "RP5"
+          ],
+          "workbook_only": [],
+          "reference_only": [
+            "C95.700"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI3_RN1",
+      "source_count": 170,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:ece89774e645eec0a763072f73c93bd0edac6508f1c46ff16cad1f9065b1d537",
+          "owners": [
+            "MDCR",
+            "RN1_1",
+            "RN1_2",
+            "RN1_3",
+            "RN1_4",
+            "RP1",
+            "RP5"
+          ],
+          "workbook_only": [],
+          "reference_only": [
+            "C95.700"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI_O00",
+      "source_count": 1331,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:1e5dc29cfd2af910b1c9c41f6a3d4e922166ea7fbc2f5a72767a509572480e9e",
+          "owners": [
+            "MDCO"
+          ],
+          "workbook_only": [
+            "O84.000"
+          ],
+          "reference_only": []
+        }
+      ]
+    },
+    {
+      "name": "DI_OBD",
+      "source_count": 793,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:140709e85304ecd0db247f0630735287769872b50ba9931e2626aae51823c413",
+          "owners": [
+            "MDCO",
+            "OB1",
+            "OB11a",
+            "OB2",
+            "OB21a"
+          ],
+          "workbook_only": [],
+          "reference_only": [
+            "O26.900x508",
+            "O26.900x509",
+            "O26.900x510",
+            "O26.900x605",
+            "O26.900x606",
+            "O26.900x607",
+            "O26.900x608",
+            "O26.900x609",
+            "O26.900x610",
+            "O26.900x611",
+            "O26.900x704",
+            "O26.900x705",
+            "O26.900x706",
+            "O26.900x707",
+            "O26.900x708",
+            "O26.900x709",
+            "O26.900x710",
+            "O26.900x711"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI_PU2",
+      "source_count": 130,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:16d5f425a4e3b1680a2b4da767f2500066413982c701f18b9d7d12f008568d45",
+          "owners": [
+            "MDCP",
+            "PU2"
+          ],
+          "workbook_only": [],
+          "reference_only": [
+            "P39.800"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI_PU3",
+      "source_count": 341,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:ed40c774da583c81dbd205d227e115f8c49d808f0514c40b7a5355a07b77a5f3",
+          "owners": [
+            "MDCP",
+            "PU3"
+          ],
+          "workbook_only": [],
+          "reference_only": [
+            "P22.100",
+            "P24.100",
+            "P55.100",
+            "P59.900",
+            "P78.800"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI_Z01",
+      "source_count": 228,
+      "classification": "trauma_category_difference",
+      "label": "头颈部创伤",
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45",
+      "workbook_only": [],
+      "reference_only": [
+        "S02.400"
+      ]
+    },
+    {
+      "name": "DI_Z02",
+      "source_count": 95,
+      "classification": "exact_trauma_category",
+      "labels": [
+        "胸部创伤"
+      ],
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45"
+    },
+    {
+      "name": "DI_Z03",
+      "source_count": 125,
+      "classification": "exact_trauma_category",
+      "labels": [
+        "腹部创伤"
+      ],
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45"
+    },
+    {
+      "name": "DI_Z04",
+      "source_count": 46,
+      "classification": "exact_trauma_category",
+      "labels": [
+        "泌尿系统创伤"
+      ],
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45"
+    },
+    {
+      "name": "DI_Z05",
+      "source_count": 29,
+      "classification": "exact_trauma_category",
+      "labels": [
+        "生殖系统创伤"
+      ],
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45"
+    },
+    {
+      "name": "DI_Z06",
+      "source_count": 142,
+      "classification": "exact_trauma_category",
+      "labels": [
+        "躯干、脊柱创伤"
+      ],
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45"
+    },
+    {
+      "name": "DI_Z07",
+      "source_count": 198,
+      "classification": "exact_trauma_category",
+      "labels": [
+        "上肢创伤"
+      ],
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45"
+    },
+    {
+      "name": "DI_Z08",
+      "source_count": 187,
+      "classification": "exact_trauma_category",
+      "labels": [
+        "下肢创伤"
+      ],
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45"
+    },
+    {
+      "name": "DI_Z09",
+      "source_count": 18,
+      "classification": "exact_trauma_category",
+      "labels": [
+        "骨盆创伤"
+      ],
+      "array_ref": "set:978a160c291d484494b80cf267f089067cd4519934c5393148e624ee2893cd45"
+    },
+    {
+      "name": "OP1_FL2",
+      "source_count": 1,
+      "classification": "fl2_combined_union_not_equivalent_predicate",
+      "array_refs": [
+        "set:cd73a330680e9103be4b35727351b8fd3caad51a1e9ff106739544d2fc7921ee"
+      ],
+      "note": "Reference tests principal and secondary against union; source requires OP2 principal and OP1 present"
+    },
+    {
+      "name": "OP2_FL2",
+      "source_count": 6,
+      "classification": "fl2_combined_union_not_equivalent_predicate",
+      "array_refs": [
+        "set:cd73a330680e9103be4b35727351b8fd3caad51a1e9ff106739544d2fc7921ee"
+      ],
+      "note": "Reference tests principal and secondary against union; source requires OP2 principal and OP1 present"
+    },
+    {
+      "name": "OP_ALL",
+      "source_count": 9514,
+      "classification": "exported_valid_operations",
+      "exact": false,
+      "workbook_only": [
+        "01.1300x002"
+      ],
+      "reference_only": [
+        "01.1300X002"
+      ]
+    },
+    {
+      "name": "OP_CD1",
+      "source_count": 17,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:0a78f5982b0e5797c9f6d4ea3112a38ef855b711e7acbf1cf18db26607f82bba",
+          "owners": [
+            "CD1",
+            "MDCC"
+          ],
+          "workbook_only": [
+            "16.0900x006",
+            "16.0902"
+          ],
+          "reference_only": []
+        }
+      ]
+    },
+    {
+      "name": "OP_DB1",
+      "source_count": 42,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:06c4f787c2419823837a6a674522bafb5f01de37649c85417941b2730f373e9f",
+          "owners": [
+            "DB1",
+            "MDCD"
+          ],
+          "workbook_only": [
+            "22.4200x007",
+            "29.3900x019"
+          ],
+          "reference_only": []
+        }
+      ]
+    },
+    {
+      "name": "OP_DB2",
+      "source_count": 39,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:679c38ff43a1f9b6469b5ab54f0405bdc1c57a346626b29630443aac9b1fcdb4",
+          "owners": [
+            "DB2",
+            "MDCD"
+          ],
+          "workbook_only": [
+            "16.0900x006",
+            "16.0902"
+          ],
+          "reference_only": []
+        }
+      ]
+    },
+    {
+      "name": "OP_DG1",
+      "source_count": 188,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:126a3c48a32ee9aa350e9152176ad5a54d9889941f95ad6c892ce6c14372852e",
+          "owners": [
+            "DG1",
+            "MDCD"
+          ],
+          "workbook_only": [],
+          "reference_only": [
+            "29.3900x019"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OP_GK2",
+      "source_count": 52,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:6d3259eb59ddcf3a0fc0abd6de3aa2f63e5a9c53d39cb3d8877ce46e50fd4e5a",
+          "owners": [
+            "GK2",
+            "MDCG"
+          ],
+          "workbook_only": [
+            "43.4100x014"
+          ],
+          "reference_only": [
+            "43.4100x022"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OP_RA2",
+      "source_count": 419,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:230a878fa7a9088f139eb1f55e34de3e051f3d8509e17bdbe9f2533318a4a5f2",
+          "owners": [
+            "MDCR",
+            "RA2"
+          ],
+          "workbook_only": [
+            "43.4100x014"
+          ],
+          "reference_only": [
+            "43.4100x022"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OP_RA4",
+      "source_count": 362,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:d43aafcc8d1c4529c02b6fbf281833c1c4aa0a89138397db9ba27175343c9517",
+          "owners": [
+            "MDCR",
+            "RA4"
+          ],
+          "workbook_only": [
+            "43.4100x014"
+          ],
+          "reference_only": [
+            "43.4100x022"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OP_ZJ1",
+      "source_count": 3883,
+      "classification": "unresolved_member_difference",
+      "candidates": [
+        {
+          "ref": "set:e46674f1efecd197ca1ce277db9479fc7fbf243f2c7cebaa24ad07b70543fbc4",
+          "owners": [
+            "MDCZ",
+            "ZJ1"
+          ],
+          "workbook_only": [
+            "10.1x00x003"
+          ],
+          "reference_only": []
+        }
+      ]
+    }
+  ],
+  "warning": "Nearest arrays are navigation hints; source data is never amended."
+}

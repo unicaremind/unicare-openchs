@@ -1,0 +1,16 @@
+{
+  "source_sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+  "status": "draft",
+  "diagnosis_match": "descendant",
+  "procedure_match": "exact",
+  "principal_blank": "reject",
+  "related_blank": "reject",
+  "related_scope": "secondary_procedures",
+  "alternatives": "any",
+  "conjunction": "all",
+  "mixed_precedence": "reject",
+  "evidence": [
+    "Research hypothesis only: diagnosis descendants require explicit dictionary closures; procedure codes use exact matching.",
+    "Blank conditions and mixed operator precedence are deliberately unresolved. This policy is not an official semantic approval."
+  ]
+}

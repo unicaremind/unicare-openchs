@@ -1,0 +1,2 @@
+# Shared by the headless API and development environment.
+jsonschema==4.26.0

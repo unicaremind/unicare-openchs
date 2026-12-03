@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/dip-table-policy.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "status": {"const": "draft"},
+    "diagnosis_match": {"enum": ["exact", "descendant"]},
+    "procedure_match": {"enum": ["exact", "descendant"]},
+    "principal_blank": {"enum": ["reject", "unrestricted", "no_principal_procedure", "no_procedures", "conservative_treatment"]},
+    "related_blank": {"enum": ["reject", "unrestricted", "no_related_procedures"]},
+    "related_scope": {"enum": ["secondary_procedures", "all_procedures"]},
+    "alternatives": {"const": "any"},
+    "conjunction": {"const": "all"},
+    "mixed_precedence": {"const": "reject"},
+    "mixed_expression_policies": {
+      "type": "object", "maxProperties": 100,
+      "propertyNames": {"type": "string", "minLength": 1, "maxLength": 256},
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false,
+        "properties": {
+          "column": {"const": "G"},
+          "source_row_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "precedence": {"enum": ["and_first", "or_first"]},
+          "status": {"const": "draft"},
+          "evidence": {"type": "array", "minItems": 1,
+                       "items": {"type": "string", "minLength": 1}}
+        },
+        "required": ["column", "source_row_sha256", "precedence", "status", "evidence"]
+      }
+    },
+    "evidence": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+  },
+  "required": ["source_sha256", "status", "diagnosis_match", "procedure_match",
+               "principal_blank", "related_blank", "related_scope", "alternatives",
+               "conjunction", "mixed_precedence", "evidence"]
+}

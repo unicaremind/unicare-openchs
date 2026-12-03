@@ -1,0 +1,18 @@
+{
+  "source_sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+  "status": "draft",
+  "diagnosis_match": "descendant",
+  "procedure_match": "exact",
+  "principal_blank": "reject",
+  "related_blank": "unrestricted",
+  "related_scope": "secondary_procedures",
+  "alternatives": "any",
+  "conjunction": "all",
+  "mixed_precedence": "reject",
+  "evidence": [
+    "Research hypothesis only: blank merge-column G adds no related-procedure predicate; column E remains mandatory.",
+    "XLSX remains authoritative. See dip-blank-pdf-review.md; PDF reader page 13 BX282/BX283 illustrates overlap, not an approved dominance rule.",
+    "No automatic coverage edges. Unsupported more-specific rows, dictionary overlap, phase precedence and independent expected cases remain blockers.",
+    "Blank basic-column E remains rejected; this policy does not implement conservative-treatment views or eligibility actions."
+  ]
+}

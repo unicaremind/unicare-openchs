@@ -1,0 +1,18 @@
+{
+  "format_version": "synthetic-case-contract-1",
+  "status": "verified_for_fixture_only",
+  "case_schema_version": "synthetic-1",
+  "diagnosis_code_system": "synthetic-diagnosis",
+  "diagnosis_code_system_version": "synthetic-1",
+  "procedure_code_system": "synthetic-procedure",
+  "procedure_code_system_version": "synthetic-1",
+  "completeness": {
+    "diagnoses_complete": "required",
+    "procedures_complete": "required"
+  },
+  "production_ready": false,
+  "limitations": [
+    "Synthetic fixture only; does not issue a production Case contract.",
+    "Hospital adapter mapping, discharge-date semantics, age reference time and procedure counting remain unapproved."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-09-14T13:28:40.988378Z",
+  "publisher": "国家医疗保障局",
+  "landing_url": "https://www.nhsa.gov.cn/art/2026/9/9/art_14_22070.html",
+  "download_url": "https://www.nhsa.gov.cn/module/download/downfile.jsp?classid=0&filename=e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+  "attachment_label": "1.按病组（DRG）付费3.0版分组方案配置信息（更新）.xlsx",
+  "download_sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+  "repository_sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+  "bytes_equal": true,
+  "scope": "Byte equality verifies the retrieved public attachment, not every semantic assumption or independent case outcome.",
+  "independent_golden_cases_obtained": 0,
+  "production_ready": false
+}

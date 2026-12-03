@@ -1,0 +1,101 @@
+[
+  {
+    "id": "DRG-AGE",
+    "source": "MDC!C4",
+    "scenario": "日龄 28/29/365/366 与年龄缺失",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DRG-COUNT",
+    "source": "ADRG!C260",
+    "scenario": "两个不同操作与重复同一操作",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DRG-CC",
+    "source": "CC!C7906",
+    "scenario": "无排除标记与排除命中对照",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DRG-FALLBACK",
+    "source": "ADRG!C539",
+    "scenario": "数字常量 1 和跨 MDC 回退",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DIP-EARLY",
+    "source": "一、先期分组!H16",
+    "scenario": "两操作都在次要操作、缺一项及资料不完整",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DIP-NEWBORN",
+    "source": "一、先期分组!F20:G23",
+    "scenario": "日龄 28/29，体重 999/1000/1499/1500/1999/2000/2499/2500",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DIP-MIXED",
+    "source": "二、并项规则下的核心病种!G34",
+    "scenario": "区分 A+(B|C) 与 (A+B)|C 的反例",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DIP-TUMOR",
+    "source": "三、诊断辅助细分-肿瘤类病种!G4",
+    "scenario": "单药与联合治疗同时匹配",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DIP-TB",
+    "source": "三、诊断辅助细分-结核类病种!H3:H4",
+    "scenario": "耐药阳性、阴性和其他诊断未知",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DIP-ELIGIBILITY",
+    "source": "五、不纳入分组的主要手术操作!C3:C4113",
+    "scenario": "三种操作资格与先期冲突",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  },
+  {
+    "id": "DIP-PRIMARY",
+    "source": "六、基层病种!B95",
+    "scenario": "基层 profile 与诊断 + 标记",
+    "expected_group": null,
+    "status": "pending_independent_evidence",
+    "reviewer": null,
+    "evidence": []
+  }
+]

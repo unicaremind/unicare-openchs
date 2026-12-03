@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://openchs.local/schemas/semantic-decision.schema.json",
+  "type":"object","additionalProperties":false,
+  "properties":{
+    "decision_id":{"type":"string","minLength":1},"code":{"type":"string","minLength":1},"status":{"enum":["pending","approved","rejected"]},
+    "workbook_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},"sheet":{"type":"string","minLength":1},"cells":{"type":"array","minItems":1,"items":{"type":"string","pattern":"^[A-Z]+[1-9][0-9]*$"}},
+    "interpretation":{"type":["string","null"]},"evidence":{"type":"array","items":{"type":"string","minLength":1}},"reviewer":{"type":["string","null"]},"verification_cases":{"type":"array","items":{"type":"string","minLength":1}},"supersedes":{"type":["string","null"]}
+  },
+  "required":["decision_id","code","status","workbook_sha256","sheet","cells","interpretation","evidence","reviewer","verification_cases","supersedes"],
+  "allOf":[{"if":{"properties":{"status":{"const":"approved"}}},"then":{"properties":{"interpretation":{"type":"string","minLength":1},"evidence":{"minItems":1},"reviewer":{"type":"string","minLength":1},"verification_cases":{"minItems":1}}}}]
+}

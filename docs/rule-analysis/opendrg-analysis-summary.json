@@ -1,0 +1,241 @@
+{
+  "analysis_date": "2026-09-14",
+  "production_ready": false,
+  "entry": {
+    "file": "index.6f656ab6.js",
+    "sha256": "758af643fc4d478968ed078322dff20516127f46c30f2b24883bb3ca2fd26bb1",
+    "table_entries": 1719,
+    "rotation": 410,
+    "replaced_calls": 7255,
+    "method": "static bounded checksum search and scope-aware constant replacement",
+    "bootstrap_retained": true
+  },
+  "selected_engine": {
+    "file": "3258.87f3ddba.js",
+    "sha256": "606c42a67bbdcd8e66c53f066b7611e8420ed39956cf7a35cb05e9ec0df9098e",
+    "exports": {
+      "CC": "z",
+      "CCE": "h",
+      "MCC": "f",
+      "SS_VALID": "w",
+      "group_record": "V",
+      "group_record_str": "a"
+    },
+    "export_bindings": {
+      "CC": 442153,
+      "CCE": 52521,
+      "MCC": 415140,
+      "SS_VALID": 551659,
+      "group_record": 663896,
+      "group_record_str": 663323
+    },
+    "function_count": 1430,
+    "classified": {
+      "mdc": 26,
+      "adrg": 537,
+      "drg": 733,
+      "drg_inline": 96,
+      "helper": 38
+    },
+    "code_arrays": 546,
+    "calls": 3906,
+    "resolved_calls": 2603,
+    "table_counts": {
+      "CC": 6337,
+      "CCE": 21043,
+      "MCC": 1581,
+      "SS_VALID": 9514
+    },
+    "production_ready": false,
+    "representation": "JavaScript control-flow IR; clinical predicates not automatically certified"
+  },
+  "inventoried_engines": 30,
+  "source_files_unchanged": true,
+  "workbook_comparison": {
+    "production_ready": false,
+    "normalization_for_comparison": {
+      "EX_prefix": "strip EX_ from workbook identifiers",
+      "no_exclusion": "compare workbook 无 and engine 999 as null; source retained"
+    },
+    "cc": {
+      "workbook": 7918,
+      "opendrg": 7918,
+      "differences": []
+    },
+    "exclusions": {
+      "workbook_codes": 21036,
+      "opendrg_codes": 21043,
+      "workbook_multi_table_codes": 0,
+      "differences": [
+        {
+          "code": "P22.100",
+          "workbook": null,
+          "opendrg": [
+            "103"
+          ]
+        },
+        {
+          "code": "P24.100",
+          "workbook": null,
+          "opendrg": [
+            "103"
+          ]
+        },
+        {
+          "code": "P39.800",
+          "workbook": null,
+          "opendrg": [
+            "104"
+          ]
+        },
+        {
+          "code": "P55.100",
+          "workbook": null,
+          "opendrg": [
+            "105"
+          ]
+        },
+        {
+          "code": "P59.900",
+          "workbook": null,
+          "opendrg": [
+            "105"
+          ]
+        },
+        {
+          "code": "P78.800",
+          "workbook": null,
+          "opendrg": [
+            "107"
+          ]
+        },
+        {
+          "code": "S02.400",
+          "workbook": null,
+          "opendrg": [
+            "128"
+          ]
+        }
+      ]
+    },
+    "outputs": {
+      "workbook_groups": 871,
+      "literal_return_targets": 846,
+      "not_literal_returned": [
+        "B000",
+        "C000",
+        "D000",
+        "E000",
+        "F000",
+        "G000",
+        "H000",
+        "I000",
+        "J000",
+        "K000",
+        "L000",
+        "M000",
+        "N000",
+        "O000",
+        "P000",
+        "Q000",
+        "R000",
+        "S000",
+        "T000",
+        "U000",
+        "V000",
+        "W000",
+        "WQY",
+        "X000",
+        "Y000"
+      ],
+      "not_in_workbook": [],
+      "note": "Static literals do not establish path reachability, official correctness, or coverage of dynamic targets"
+    },
+    "mdc_call_order": [
+      "MDCA",
+      "MDCP",
+      "MDCY",
+      "MDCZ",
+      "MDCM",
+      "MDCN",
+      "MDCO",
+      "MDCB",
+      "MDCC",
+      "MDCD",
+      "MDCE",
+      "MDCF",
+      "MDCG",
+      "MDCH",
+      "MDCI",
+      "MDCJ",
+      "MDCK",
+      "MDCL",
+      "MDCQ",
+      "MDCR",
+      "MDCS",
+      "MDCT",
+      "MDCU",
+      "MDCV",
+      "MDCW",
+      "MDCX"
+    ],
+    "engine_sha256": "606c42a67bbdcd8e66c53f066b7611e8420ed39956cf7a35cb05e9ec0df9098e",
+    "audit_rows_sha256": "b09e63b51ce278dd311067ab41ef669f6754793e6b31e9f06dbf49c6ef0ebf8e",
+    "workbook_sha256": [
+      "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f"
+    ]
+  },
+  "source_set_matches": {
+    "total": 634,
+    "exact_membership": 607
+  },
+  "verification": {
+    "synthetic_only": true,
+    "original_is_not_clinical_gold_standard": true,
+    "equivalence_cases": 169,
+    "reverse_replays": 169,
+    "exceptions": []
+  },
+  "observations": [
+    {
+      "id": "baseline",
+      "status": "分组成功",
+      "group": "ES45"
+    },
+    {
+      "id": "age_70",
+      "status": "分组成功",
+      "group": "ES4G"
+    },
+    {
+      "id": "age_blank",
+      "status": "分组成功",
+      "group": "PU35"
+    },
+    {
+      "id": "age_nonnumeric",
+      "status": "分组成功",
+      "group": "ES45"
+    },
+    {
+      "id": "ic2_single",
+      "status": "分组成功",
+      "group": "IC39"
+    },
+    {
+      "id": "ic2_duplicate",
+      "status": "分组成功",
+      "group": "IC29"
+    },
+    {
+      "id": "ic2_distinct",
+      "status": "分组成功",
+      "group": "IC29"
+    },
+    {
+      "id": "unrelated_valid_operation",
+      "status": "歧义病案",
+      "group": "EQY"
+    }
+  ]
+}

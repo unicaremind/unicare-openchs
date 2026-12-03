@@ -1,0 +1,321 @@
+{
+  "date": "2026-09-17",
+  "status": "comparison_only_pending_semantic_review",
+  "production_ready": false,
+  "sources": {
+    "xlsx": {
+      "path": "docs/304d49bda67940e89dd9e401b01ae672.xlsx",
+      "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d"
+    },
+    "pdf": {
+      "path": "docs/DIP3.0分组方案更新 2.pdf",
+      "sha256": "4bcd9f0d199493409b09b71ae9c7da64fa3f353832f50cc1c1d2678ff6602586",
+      "page_count": 311,
+      "page_numbering": "1-based PDF reader page tree; includes cover pages"
+    },
+    "policy": {
+      "path": "docs/rule-analysis/dip-table-policy.draft.json",
+      "sha256": "1faebd67571a2f6a684009ace5e2840c8b977d85ff903d3f92f9435384fd25bd"
+    }
+  },
+  "method": {
+    "pdf_parser": "pypdf 6.19.0",
+    "row_key": "BX/JC + source sequence",
+    "normalization": "remove whitespace; remove only NUL-encoded numeric footer lines; retain numeric code continuation lines",
+    "xlsx_source_check": "profile_dip_tables.py rerun against actual XLSX; full row values and coordinates checked",
+    "comparison_scope": "all 3235 blank-operation rows; text extraction, not rendered visual inspection"
+  },
+  "counts": {
+    "BX": {
+      "blank_rows": 1275,
+      "unique_pdf_matches": 1275,
+      "exact_normalized_text_matches": 1272,
+      "text_review_required": 3,
+      "blank_rows_with_exact_key_nonblank_siblings": 143,
+      "blank_column": "G"
+    },
+    "JC": {
+      "blank_rows": 1960,
+      "unique_pdf_matches": 1960,
+      "exact_normalized_text_matches": 1960,
+      "text_review_required": 0,
+      "blank_rows_with_exact_key_nonblank_siblings": 603,
+      "blank_column": "E"
+    }
+  },
+  "text_differences": [
+    {
+      "id": "DIP:二、并项规则下的核心病种:1084",
+      "source": {
+        "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+        "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+        "sheet": "二、并项规则下的核心病种",
+        "row": 1084,
+        "cells": [
+          "A1084",
+          "B1084",
+          "C1084",
+          "D1084",
+          "E1084",
+          "F1084",
+          "H1084"
+        ]
+      },
+      "source_sequence": "BX1101",
+      "blank_cell": "G1084",
+      "status": "review_required",
+      "pdf_matches": [
+        {
+          "page": 40,
+          "object": 199,
+          "text": "M10痛风80.8401|80.8800x003|80.8801指关节病损切除术|�囊病损切除术|趾关节病损切除术"
+        }
+      ],
+      "xlsx_normalized_row": "M10痛风80.8401|80.8800x003|80.8801指关节病损切除术|𧿹囊病损切除术|趾关节病损切除术",
+      "exact_key_nonblank_siblings": []
+    },
+    {
+      "id": "DIP:二、并项规则下的核心病种:1123",
+      "source": {
+        "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+        "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+        "sheet": "二、并项规则下的核心病种",
+        "row": 1123,
+        "cells": [
+          "A1123",
+          "B1123",
+          "C1123",
+          "D1123",
+          "E1123",
+          "F1123",
+          "H1123"
+        ]
+      },
+      "source_sequence": "BX1140",
+      "blank_cell": "G1123",
+      "status": "review_required",
+      "pdf_matches": [
+        {
+          "page": 41,
+          "object": 204,
+          "text": "M25.6关节僵硬，不可归类在他处者80.4401|80.4800x002|80.4800x005|80.4801|80.4802指关节松解术|�趾关节松解术|距下关节囊松解术|跖关节松解术|趾关节松解术"
+        }
+      ],
+      "xlsx_normalized_row": "M25.6关节僵硬，不可归类在他处者80.4401|80.4800x002|80.4800x005|80.4801|80.4802指关节松解术|𧿹趾关节松解术|距下关节囊松解术|跖关节松解术|趾关节松解术",
+      "exact_key_nonblank_siblings": []
+    },
+    {
+      "id": "DIP:二、并项规则下的核心病种:1683",
+      "source": {
+        "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+        "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+        "sheet": "二、并项规则下的核心病种",
+        "row": 1683,
+        "cells": [
+          "A1683",
+          "B1683",
+          "C1683",
+          "D1683",
+          "E1683",
+          "F1683",
+          "H1683"
+        ]
+      },
+      "source_sequence": "BX1700",
+      "blank_cell": "G1683",
+      "status": "review_required",
+      "pdf_matches": [
+        {
+          "page": 64,
+          "object": 319,
+          "text": "S96在踝和足水平的肌肉和肌腱损伤83.6400x013|83.6400x015趾肌腱缝合术|�长伸肌腱缝合术"
+        }
+      ],
+      "xlsx_normalized_row": "S96在踝和足水平的肌肉和肌腱损伤83.6400x013|83.6400x015趾肌腱缝合术|𧿹长伸肌腱缝合术",
+      "exact_key_nonblank_siblings": []
+    }
+  ],
+  "examples": [
+    {
+      "id": "DIP:二、并项规则下的核心病种:3",
+      "source": {
+        "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+        "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+        "sheet": "二、并项规则下的核心病种",
+        "row": 3,
+        "cells": [
+          "A3",
+          "B3",
+          "C3",
+          "D3",
+          "E3",
+          "F3",
+          "H3"
+        ]
+      },
+      "source_sequence": "BX20",
+      "blank_cell": "G3",
+      "status": "unique_exact_text_match",
+      "pdf_matches": [
+        {
+          "page": 4,
+          "object": 19,
+          "text": "A09.0其他和未特指传染性病因的胃肠炎和结肠炎44.1300x001|45.1300x004|45.2302胃镜检查|胃-十二指肠镜检查|电子结肠镜检查"
+        }
+      ],
+      "xlsx_normalized_row": "A09.0其他和未特指传染性病因的胃肠炎和结肠炎44.1300x001|45.1300x004|45.2302胃镜检查|胃-十二指肠镜检查|电子结肠镜检查",
+      "exact_key_nonblank_siblings": []
+    },
+    {
+      "id": "DIP:二、并项规则下的核心病种:35",
+      "source": {
+        "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+        "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+        "sheet": "二、并项规则下的核心病种",
+        "row": 35,
+        "cells": [
+          "A35",
+          "B35",
+          "C35",
+          "D35",
+          "E35",
+          "F35",
+          "H35"
+        ]
+      },
+      "source_sequence": "BX52",
+      "blank_cell": "G35",
+      "status": "unique_exact_text_match",
+      "pdf_matches": [
+        {
+          "page": 5,
+          "object": 24,
+          "text": "C02舌其他和未特指部位的恶性肿瘤25.2x00|25.2x01舌部分切除术|半舌切除术"
+        }
+      ],
+      "xlsx_normalized_row": "C02舌其他和未特指部位的恶性肿瘤25.2x00|25.2x01舌部分切除术|半舌切除术",
+      "exact_key_nonblank_siblings": [
+        "BX51"
+      ]
+    },
+    {
+      "id": "DIP:二、并项规则下的核心病种:266",
+      "source": {
+        "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+        "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+        "sheet": "二、并项规则下的核心病种",
+        "row": 266,
+        "cells": [
+          "A266",
+          "B266",
+          "C266",
+          "D266",
+          "E266",
+          "F266",
+          "H266"
+        ]
+      },
+      "source_sequence": "BX283",
+      "blank_cell": "G266",
+      "status": "unique_exact_text_match",
+      "pdf_matches": [
+        {
+          "page": 13,
+          "object": 64,
+          "text": "C91.0急性淋巴细胞白血病[ALL]41.3800x001|41.3100骨髓穿刺术|骨髓活组织检查"
+        }
+      ],
+      "xlsx_normalized_row": "C91.0急性淋巴细胞白血病[ALL]41.3800x001|41.3100骨髓穿刺术|骨髓活组织检查",
+      "exact_key_nonblank_siblings": [
+        "BX282"
+      ]
+    },
+    {
+      "id": "DIP:四、基础规则下的核心病种:3",
+      "source": {
+        "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+        "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+        "sheet": "四、基础规则下的核心病种",
+        "row": 3,
+        "cells": [
+          "A3",
+          "B3",
+          "C3",
+          "D3",
+          "F3"
+        ]
+      },
+      "source_sequence": "JC1858",
+      "blank_cell": "E3",
+      "status": "unique_exact_text_match",
+      "pdf_matches": [
+        {
+          "page": 75,
+          "object": 380,
+          "text": "A01.0伤寒"
+        }
+      ],
+      "xlsx_normalized_row": "A01.0伤寒",
+      "exact_key_nonblank_siblings": []
+    },
+    {
+      "id": "DIP:四、基础规则下的核心病种:22",
+      "source": {
+        "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+        "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+        "sheet": "四、基础规则下的核心病种",
+        "row": 22,
+        "cells": [
+          "A22",
+          "B22",
+          "C22",
+          "D22",
+          "F22"
+        ]
+      },
+      "source_sequence": "JC1877",
+      "blank_cell": "E22",
+      "status": "unique_exact_text_match",
+      "pdf_matches": [
+        {
+          "page": 75,
+          "object": 380,
+          "text": "A40链球菌性脓毒症"
+        }
+      ],
+      "xlsx_normalized_row": "A40链球菌性脓毒症",
+      "exact_key_nonblank_siblings": [
+        "JC1876"
+      ]
+    }
+  ],
+  "conservative_treatment_evidence": {
+    "pdf_reader_page": 247,
+    "section": "（二）不纳入分组的主要手术操作列表",
+    "examples": [
+      "00.0100 头和颈部血管治疗性超声 按保守治疗入组",
+      "00.0101 头部血管治疗性超声 按保守治疗入组"
+    ]
+  },
+  "keyword_search": {
+    "空白": [],
+    "空值": [],
+    "未开展": [],
+    "无手术": []
+  },
+  "ledger": {
+    "path": "/tmp/openchs-blank-review/rows.jsonl",
+    "rows": 3235,
+    "sha256": "07e56c3be3ee3d7778255d7c8806da75d4f9fc35b5b3600a0a53d1420790bf85"
+  },
+  "reproduction_script": {
+    "path": "/tmp/openchs-blank-review/pdf_check.py",
+    "sha256": "056736d7dda37c5da05d3145857a102974851b6189bf4c37c70e04802016b476"
+  },
+  "limitations": [
+    "PDF blank cells do not independently define unrestricted versus absent-procedure versus fallback semantics.",
+    "Exact-key sibling counts are not exhaustive overlap coverage; code alternatives and dictionary descendants can add overlaps.",
+    "Three procedure-name glyph differences remain; no replacement character is treated as an exact match.",
+    "No executable policy, compiler, priority graph or production gate changed."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "file": "<data-dir>/DIP3.0分组方案更新 2.pdf",
+  "sha256": "4bcd9f0d199493409b09b71ae9c7da64fa3f353832f50cc1c1d2678ff6602586",
+  "bytes": 3419855,
+  "compressed_streams": 1305,
+  "decoded_streams": 1296,
+  "page_markers_in_decoded_streams": 0,
+  "cmap_streams": [
+    {
+      "bytes": 609,
+      "mapping_sections": 0,
+      "sha256": "f04e57a1989da90fd20d84bb5b94a10a8c91382df49513f33606ee1ae300e125"
+    },
+    {
+      "bytes": 351,
+      "mapping_sections": 0,
+      "sha256": "8c6726b814471ff0433ae300fe452d3357cb827ab712dd21feff63225c503dbc"
+    },
+    {
+      "bytes": 898,
+      "mapping_sections": 0,
+      "sha256": "ea82d0b992c97e3e670cfbbee2a9e20ae88a0679462860f0ae4aeef6106d5b56"
+    },
+    {
+      "bytes": 763,
+      "mapping_sections": 0,
+      "sha256": "b09b9354ea1a77c7b069d5c85dfacfec5fe91359b371318fa9dd891978d87f63"
+    },
+    {
+      "bytes": 966,
+      "mapping_sections": 0,
+      "sha256": "00df78917ed079475c84020bed310384016ff0c392f4dde63d992f517a537f52"
+    },
+    {
+      "bytes": 910,
+      "mapping_sections": 0,
+      "sha256": "3bbaf2089e45d6a777d7ab5bb72b28837583c2bcee5f6b078f83c92ea8e1b6b0"
+    },
+    {
+      "bytes": 28284,
+      "mapping_sections": 0,
+      "sha256": "860691fb9eb88f9f939dfe188f7692aabb96bd9b3b9135772a9e7f20318146cc"
+    },
+    {
+      "bytes": 904,
+      "mapping_sections": 0,
+      "sha256": "dd707b40b8f328e221a3483e75d1de82f0920e8f3aa831e50eeb5e98d34ecaf4"
+    },
+    {
+      "bytes": 464,
+      "mapping_sections": 0,
+      "sha256": "05524d473ff3910fb992034433ee2c8e8a28a8cb688c02f2d1917073fb6f34a7"
+    },
+    {
+      "bytes": 966,
+      "mapping_sections": 0,
+      "sha256": "00df78917ed079475c84020bed310384016ff0c392f4dde63d992f517a537f52"
+    },
+    {
+      "bytes": 462,
+      "mapping_sections": 0,
+      "sha256": "bcc31625a2d7e8e9a77086d533367f4e6bc051c853489668cca94c11c5673332"
+    },
+    {
+      "bytes": 407,
+      "mapping_sections": 0,
+      "sha256": "ec165d552d4bdd7b52e30ad3cbbe2e718d38cb9dc898200bd52fc79bc4f0bd8e"
+    },
+    {
+      "bytes": 966,
+      "mapping_sections": 0,
+      "sha256": "00df78917ed079475c84020bed310384016ff0c392f4dde63d992f517a537f52"
+    },
+    {
+      "bytes": 28284,
+      "mapping_sections": 0,
+      "sha256": "860691fb9eb88f9f939dfe188f7692aabb96bd9b3b9135772a9e7f20318146cc"
+    },
+    {
+      "bytes": 910,
+      "mapping_sections": 0,
+      "sha256": "3bbaf2089e45d6a777d7ab5bb72b28837583c2bcee5f6b078f83c92ea8e1b6b0"
+    },
+    {
+      "bytes": 994,
+      "mapping_sections": 0,
+      "sha256": "956ffacd9a0d8b884fb17912044b070fffe1ee6b440a2b46e1b574a41e3a5a18"
+    },
+    {
+      "bytes": 742,
+      "mapping_sections": 0,
+      "sha256": "ae39eacc9eed276840828480989fb47fc1c3b05137366e7ef9e9996d85954661"
+    },
+    {
+      "bytes": 910,
+      "mapping_sections": 0,
+      "sha256": "3bbaf2089e45d6a777d7ab5bb72b28837583c2bcee5f6b078f83c92ea8e1b6b0"
+    },
+    {
+      "bytes": 742,
+      "mapping_sections": 0,
+      "sha256": "ae39eacc9eed276840828480989fb47fc1c3b05137366e7ef9e9996d85954661"
+    },
+    {
+      "bytes": 28284,
+      "mapping_sections": 0,
+      "sha256": "860691fb9eb88f9f939dfe188f7692aabb96bd9b3b9135772a9e7f20318146cc"
+    },
+    {
+      "bytes": 5874,
+      "mapping_sections": 0,
+      "sha256": "593f13106620d225f23d79f07871750d9805fea56ffb5476904e66b4bc9d889e"
+    }
+  ],
+  "cmap_count": 21,
+  "text_extraction": "not emitted: content streams require font-resource/object-stream binding"
+}

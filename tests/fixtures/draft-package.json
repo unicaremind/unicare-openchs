@@ -1,0 +1,40 @@
+{
+  "system": "DIP",
+  "rule_version": "3.0",
+  "package_revision": "audit.1",
+  "region": "unverified",
+  "care_setting": "unverified",
+  "engine_version": "0.0.0",
+  "compiler_version": "0.1.0",
+  "dsl_version": "0.1.0",
+  "case_schema_version": "1.0-draft",
+  "source_sha256": [
+    "0000000000000000000000000000000000000000000000000000000000000000"
+  ],
+  "artifact_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "effective_from": null,
+  "effective_until": null,
+  "code_dictionary_systems": {
+    "diagnosis": "unverified",
+    "procedure": "unverified"
+  },
+  "code_dictionary_versions": {
+    "diagnosis": "unverified",
+    "procedure": "unverified"
+  },
+  "semantic_profile": "unverified",
+  "base_package_hash": null,
+  "status": "draft",
+  "production_ready": false,
+  "gates": {
+    "syntax": false,
+    "references": false,
+    "semantics": false,
+    "golden_cases": false,
+    "source_verified": false,
+    "redistribution_reviewed": false
+  },
+  "review_evidence": [],
+  "code_license": null,
+  "rules_license": null
+}

@@ -1,0 +1,62 @@
+{
+  "format_version": "1.0-self-labeled-summary",
+  "production_ready": false,
+  "independent_golden_cases": 0,
+  "self_labeled_records": 1775,
+  "label_status": "not_assessed",
+  "reason_codes": [
+    "SELF_LABEL_NO_EXTERNAL_EXPECTATION"
+  ],
+  "source_files": [
+    {
+      "file": "61b7c69d006e10e93106.xlsx",
+      "sha256": "5297f71bb27171c7297f79a0fd70d27b6d4da5ac1fcd59edf681f46ab7ba5dbb",
+      "rows": 763,
+      "sheets": [
+        {
+          "name": "Sheet1",
+          "header_row": 1,
+          "rows": 763
+        }
+      ]
+    },
+    {
+      "file": "7978bd6399a4dfc5e656.xlsx",
+      "sha256": "2d45f62744169196c1cb05c83e03f41b7be36f38a490b6ef40a8c1372641e2df",
+      "rows": 1000,
+      "sheets": [
+        {
+          "name": "Sheet1",
+          "header_row": 1,
+          "rows": 1000
+        }
+      ]
+    },
+    {
+      "file": "9ca31c7c01bf386b1832.xlsx",
+      "sha256": "775538dfe768acc35eb2a7654ba2e2cbe12cf1c191f9e9d693d013ccc66f244f",
+      "rows": 6,
+      "sheets": [
+        {
+          "name": "TEST_DATA",
+          "header_row": 1,
+          "rows": 6
+        }
+      ]
+    },
+    {
+      "file": "9e2c114b0bc0c0103b4a.xlsx",
+      "sha256": "2e77d9ccaa41c2c0a98d29c4c84b769f122d98fb23d60c216d9de135be2bdb71",
+      "rows": 6,
+      "sheets": [
+        {
+          "name": "DRG基本信息",
+          "header_row": 1,
+          "rows": 6
+        }
+      ]
+    }
+  ],
+  "output_path": "/tmp/openchs-gold-std-self-labels.json",
+  "privacy": "expanded case rows remain outside repository"
+}

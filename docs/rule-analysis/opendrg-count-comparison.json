@@ -1,0 +1,90 @@
+{
+  "production_ready": false,
+  "official_gold_standard": false,
+  "cases": [
+    {
+      "id": "count.IC2.single",
+      "unique_codes": "IC39",
+      "occurrences": "IC39",
+      "reference_csv": "IC39",
+      "reference_secondary_facts": "IC39"
+    },
+    {
+      "id": "count.IC2.duplicate",
+      "unique_codes": "IC39",
+      "occurrences": "IC29",
+      "reference_csv": "IC29",
+      "reference_secondary_facts": "IC29"
+    },
+    {
+      "id": "count.IC2.distinct",
+      "unique_codes": "IC29",
+      "occurrences": "IC29",
+      "reference_csv": "IC29",
+      "reference_secondary_facts": "IC29"
+    },
+    {
+      "id": "count.IC2.secondary_only",
+      "unique_codes": "IU19",
+      "occurrences": "IU19",
+      "reference_csv": "IU19",
+      "reference_secondary_facts": "IU19"
+    },
+    {
+      "id": "count.IC2.reverse",
+      "unique_codes": "IC29",
+      "occurrences": "IC29",
+      "reference_csv": "IC29",
+      "reference_secondary_facts": "IC29"
+    },
+    {
+      "id": "count.FL2.single",
+      "unique_codes": "FJ19",
+      "occurrences": "FJ19",
+      "reference_csv": "FJ19",
+      "reference_secondary_facts": "FJ19"
+    },
+    {
+      "id": "count.FL2.duplicate",
+      "unique_codes": "FJ19",
+      "occurrences": "FJ19",
+      "reference_csv": "FJ19",
+      "reference_secondary_facts": "FJ19"
+    },
+    {
+      "id": "count.FL2.distinct",
+      "unique_codes": "FJ19",
+      "occurrences": "FJ19",
+      "reference_csv": "FJ19",
+      "reference_secondary_facts": "FJ19"
+    },
+    {
+      "id": "count.FL2.secondary_only",
+      "unique_codes": "FT15",
+      "occurrences": "FT15",
+      "reference_csv": "FT15",
+      "reference_secondary_facts": "FT15"
+    },
+    {
+      "id": "count.FL2.reverse",
+      "unique_codes": "FL29",
+      "occurrences": "FL29",
+      "reference_csv": "FL29",
+      "reference_secondary_facts": "FL29"
+    },
+    {
+      "id": "count.FL2.ablation_duplicate",
+      "unique_codes": "FL49",
+      "occurrences": "FL49",
+      "reference_csv": "FL29",
+      "reference_secondary_facts": "FL29"
+    },
+    {
+      "id": "count.FL2.ablation_distinct",
+      "unique_codes": "FL49",
+      "occurrences": "FL49",
+      "reference_csv": "FL29",
+      "reference_secondary_facts": "FL29"
+    }
+  ]
+}

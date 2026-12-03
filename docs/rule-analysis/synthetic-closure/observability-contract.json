@@ -1,0 +1,9 @@
+{
+  "format_version": "synthetic-observability-1",
+  "status": "test_only",
+  "required_dimensions": ["package_revision", "system", "status", "reason_code"],
+  "required_events": ["package_load", "case_result", "validation_failure", "activation", "rollback"],
+  "privacy": {"case_payload_logged": false, "trace_redaction": "synthetic-pointer-only"},
+  "retention_days": 30,
+  "production_ready": false
+}

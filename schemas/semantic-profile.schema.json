@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/semantic-profile.schema.json",
+  "type": "object", "additionalProperties": false,
+  "properties": {
+    "profile_id": {"type":"string","minLength":1}, "system":{"enum":["DRG","DIP"]}, "version":{"type":"string","minLength":1},
+    "dictionary_match":{"enum":["exact","descendant","profile_defined"]}, "count_mode":{"enum":["unique_codes","occurrences","profile_defined"]},
+    "unknown_policy":{"enum":["block","profile_defined"]}, "default_rule_policy":{"enum":["explicit_last","profile_defined"]}, "entry_policy":{"enum":["ordered_first_match","profile_defined"]},
+    "procedure_views":{"type":"array","minItems":1,"uniqueItems":true,"items":{"type":"string","minLength":1}}, "phases":{"type":"array","minItems":1,"uniqueItems":true,"items":{"type":"string","minLength":1}},
+    "coverage_edges":{"type":"array","items":{"$ref":"#/$defs/edge"}}, "fact_providers":{"type":"array","uniqueItems":true,"items":{"type":"string","minLength":1}}, "evidence":{"type":"array","minItems":1,"items":{"type":"string","minLength":1}}, "status":{"enum":["draft","verified"]}
+  },
+  "required":["profile_id","system","version","dictionary_match","count_mode","unknown_policy","default_rule_policy","entry_policy","procedure_views","phases","coverage_edges","fact_providers","evidence","status"],
+  "$defs":{"edge":{"type":"object","additionalProperties":false,"properties":{"from":{"type":"string","minLength":1},"to":{"type":"string","minLength":1},"relation":{"enum":["dominates","fallback","excludes"]},"condition":{"type":["string","null"]}},"required":["from","to","relation","condition"]}}
+}

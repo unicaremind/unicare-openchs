@@ -1,0 +1,97 @@
+{
+  "artifact_kind": "dictionary_source_inventory",
+  "status": "official_source_owner_confirmed",
+  "production_ready": false,
+  "namespace": "diagnosis",
+  "candidate_code_system": "ICD-11-MMS",
+  "source_file": "<data-dir>/国际疾病分类第十一次修订本（ICD-11）中文版.xlsx",
+  "source_sha256": "a085793294b8c321c069d3767b24e85b70d4374c1892c22ed92a5c9e27e274a8",
+  "source_bytes": 1011902,
+  "sheet": "ICD-11 MMS 简明编码列表",
+  "rows": 32197,
+  "nonempty_codes": 31705,
+  "valid_code_rows": 27502,
+  "non_valid_rows": 4695,
+  "duplicate_codes": 0,
+  "row_shape": [
+    "章节或编码",
+    "中文名称",
+    "是否为有效码"
+  ],
+  "markers": {
+    "chapter": 28,
+    "level_markers": 749,
+    "coded_rows": 30928
+  },
+  "metadata": {
+    "creator": "Can Celik",
+    "last_modified_by": "webuser",
+    "created": "2018-06-07T11:30:20Z",
+    "modified": "2018-12-21T07:27:46Z"
+  },
+  "blocking_findings": [
+    "Official source accepted by project owner; formal release/version and licensing metadata remain unspecified.",
+    "Parent relationships are not explicit source columns; no hierarchy edges or closures are generated.",
+    "Catalog is a separate ICD-11 asset, not a replacement for dictionary systems bound to existing DRG/DIP packages."
+  ],
+  "next_required_evidence": [
+    "authorized upstream publication and redistribution terms are recorded as owner_confirmed",
+    "explicit parent edges with source coordinates for every node",
+    "release/version and effective-date binding",
+    "review of extension, retired, replacement, and postcoordination semantics"
+  ],
+  "official_source_owner_confirmed": true,
+  "confirmation_basis": "Project owner explicitly confirmed this exact workbook as official in this conversation.",
+  "catalog_counts": {
+    "rows": 32197,
+    "nonempty_codes": 31705,
+    "valid_code_rows": 27502,
+    "code_rows": 30928
+  },
+  "catalog_sha256": "4d0ab847964298ea9245695c70d32e0232152e3cfa775f7a081a8387ee289ccf",
+  "hierarchy_review": {
+    "status": "pending_business_review",
+    "executable": false,
+    "edge_count": 30901,
+    "basis_counts": {
+      "dotted_base_candidate": 12740,
+      "ordered_level_marker": 505,
+      "ordered_marker_scope": 17656
+    },
+    "catalog_sha256": "521f555b5cba41ce7b891091f472f425b6b860232c1d02ade10194a55ca7f7e6",
+    "structure_audit": {
+      "acyclic": true,
+      "node_count": 18405,
+      "multi_parent_node_count": 12740,
+      "max_parent_count": 2,
+      "multi_parent_basis_counts": {
+        "dotted_base_candidate+ordered_marker_scope": 12740
+      },
+      "multi_parent_level_counts": {
+        "1": 5755,
+        "2": 5143,
+        "3": 1689,
+        "4": 74,
+        "5": 79
+      },
+    "multi_parent_depth_counts": {"2": 12740},
+    "review_batches": {
+      "levels": ["1", "2"],
+      "max_batch": 500,
+      "batch_count": 571,
+      "edge_count": 14855
+    },
+    "owner_policy_materialization": {
+      "status": "owner_policy_confirmed",
+      "executable_candidate": true,
+      "nodes": 31677,
+      "edges": 30901,
+      "closure_pairs": 77009,
+      "dictionaries_sha256": "20864718493e6be9a83410752a7435a3e9c54bd1906a7e9195666f89cc00ed06",
+      "version": "snapshot:a085793294b8c321c069d3767b24e85b70d4374c1892c22ed92a5c9e27e274a8",
+      "production_ready": false
+    }
+    }
+  },
+  "non_valid_rows_note": "Includes blank and explanatory rows; not an invalid-code count."
+}

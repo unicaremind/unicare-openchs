@@ -1,0 +1,710 @@
+[
+  {
+    "file": "304d49bda67940e89dd9e401b01ae672.xlsx",
+    "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+    "sheets": [
+      {
+        "name": "一、先期分组",
+        "state": "visible",
+        "header_row": 3,
+        "fields": [
+          {
+            "cell": "A3",
+            "name": "分类"
+          },
+          {
+            "cell": "B3",
+            "name": "序号"
+          },
+          {
+            "cell": "C3",
+            "name": "分组名称"
+          },
+          {
+            "cell": "D3",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "E3",
+            "name": "主要诊断名称"
+          },
+          {
+            "cell": "F3",
+            "name": "主要手术操作编码"
+          },
+          {
+            "cell": "G3",
+            "name": "主要手术操作名称"
+          },
+          {
+            "cell": "H3",
+            "name": "说明"
+          }
+        ],
+        "nonempty_rows": 23,
+        "data_rows": 20,
+        "cells": 157,
+        "formulas": 0,
+        "merged_ranges": [
+          "A1:H1"
+        ]
+      },
+      {
+        "name": "二、并项规则下的核心病种",
+        "state": "visible",
+        "header_row": 2,
+        "fields": [
+          {
+            "cell": "A2",
+            "name": "分类"
+          },
+          {
+            "cell": "B2",
+            "name": "序号"
+          },
+          {
+            "cell": "C2",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "D2",
+            "name": "主要诊断名称"
+          },
+          {
+            "cell": "E2",
+            "name": "主要手术操作编码"
+          },
+          {
+            "cell": "F2",
+            "name": "主要手术操作名称"
+          },
+          {
+            "cell": "G2",
+            "name": "相关手术操作编码"
+          },
+          {
+            "cell": "H2",
+            "name": "相关手术操作名称"
+          }
+        ],
+        "nonempty_rows": 1727,
+        "data_rows": 1725,
+        "cells": 12533,
+        "formulas": 0,
+        "merged_ranges": [
+          "A1:D1"
+        ]
+      },
+      {
+        "name": "三、诊断辅助细分-烧伤类病种",
+        "state": "visible",
+        "header_row": 3,
+        "fields": [
+          {
+            "cell": "A3",
+            "name": "分类"
+          },
+          {
+            "cell": "B3",
+            "name": "序号"
+          },
+          {
+            "cell": "C3",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "D3",
+            "name": "烧伤腐蚀伤程度"
+          },
+          {
+            "cell": "E3",
+            "name": "其他诊断编码"
+          },
+          {
+            "cell": "F3",
+            "name": "烧伤腐蚀伤面积"
+          },
+          {
+            "cell": "G3",
+            "name": "主要手术操作编码"
+          },
+          {
+            "cell": "H3",
+            "name": "主要手术操作名称"
+          },
+          {
+            "cell": "I3",
+            "name": "相关手术操作编码"
+          },
+          {
+            "cell": "J3",
+            "name": "相关手术操作名称"
+          }
+        ],
+        "nonempty_rows": 28,
+        "data_rows": 25,
+        "cells": 200,
+        "formulas": 0,
+        "merged_ranges": []
+      },
+      {
+        "name": "三、诊断辅助细分-肿瘤类病种",
+        "state": "visible",
+        "header_row": 2,
+        "fields": [
+          {
+            "cell": "A2",
+            "name": "分类"
+          },
+          {
+            "cell": "B2",
+            "name": "序号"
+          },
+          {
+            "cell": "C2",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "D2",
+            "name": "主要诊断名称"
+          },
+          {
+            "cell": "E2",
+            "name": "其他诊断编码"
+          },
+          {
+            "cell": "F2",
+            "name": "其他诊断名称"
+          },
+          {
+            "cell": "G2",
+            "name": "主要手术操作/\n相关手术操作编码"
+          },
+          {
+            "cell": "H2",
+            "name": "主要手术操作/\n相关手术操作名称"
+          }
+        ],
+        "nonempty_rows": 44,
+        "data_rows": 42,
+        "cells": 345,
+        "formulas": 0,
+        "merged_ranges": []
+      },
+      {
+        "name": "三、诊断辅助细分-结核类病种",
+        "state": "visible",
+        "header_row": 2,
+        "fields": [
+          {
+            "cell": "A2",
+            "name": "分类"
+          },
+          {
+            "cell": "B2",
+            "name": "序号"
+          },
+          {
+            "cell": "C2",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "D2",
+            "name": "主要诊断名称"
+          },
+          {
+            "cell": "E2",
+            "name": "主要手术操作编码"
+          },
+          {
+            "cell": "F2",
+            "name": "主要手术操作名称"
+          },
+          {
+            "cell": "G2",
+            "name": "是否耐药"
+          },
+          {
+            "cell": "H2",
+            "name": "是否耐药说明"
+          }
+        ],
+        "nonempty_rows": 48,
+        "data_rows": 46,
+        "cells": 361,
+        "formulas": 0,
+        "merged_ranges": []
+      },
+      {
+        "name": "附表—结核耐药诊断",
+        "state": "visible",
+        "header_row": 2,
+        "fields": [
+          {
+            "cell": "A2",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "B2",
+            "name": "主要诊断名称"
+          }
+        ],
+        "nonempty_rows": 50,
+        "data_rows": 48,
+        "cells": 99,
+        "formulas": 0,
+        "merged_ranges": [
+          "A1:B1"
+        ]
+      },
+      {
+        "name": "四、基础规则下的核心病种",
+        "state": "visible",
+        "header_row": 2,
+        "fields": [
+          {
+            "cell": "A2",
+            "name": "分类"
+          },
+          {
+            "cell": "B2",
+            "name": "序号"
+          },
+          {
+            "cell": "C2",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "D2",
+            "name": "主要诊断名称"
+          },
+          {
+            "cell": "E2",
+            "name": "主要手术操作编码"
+          },
+          {
+            "cell": "F2",
+            "name": "主要手术操作名称"
+          }
+        ],
+        "nonempty_rows": 3270,
+        "data_rows": 3268,
+        "cells": 17654,
+        "formulas": 0,
+        "merged_ranges": []
+      },
+      {
+        "name": "五、不纳入分组的主要诊断",
+        "state": "visible",
+        "header_row": 3,
+        "fields": [
+          {
+            "cell": "A3",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "B3",
+            "name": "主要诊断名称"
+          }
+        ],
+        "nonempty_rows": 4745,
+        "data_rows": 4742,
+        "cells": 9488,
+        "formulas": 0,
+        "merged_ranges": [
+          "A1:B1",
+          "A2:B2"
+        ]
+      },
+      {
+        "name": "五、不纳入分组的主要手术操作",
+        "state": "visible",
+        "header_row": 2,
+        "fields": [
+          {
+            "cell": "A2",
+            "name": "主要手术操作编码"
+          },
+          {
+            "cell": "B2",
+            "name": "主要手术操作名称"
+          },
+          {
+            "cell": "C2",
+            "name": "说明"
+          }
+        ],
+        "nonempty_rows": 4113,
+        "data_rows": 4111,
+        "cells": 12337,
+        "formulas": 0,
+        "merged_ranges": [
+          "A1:C1"
+        ]
+      },
+      {
+        "name": "六、基层病种",
+        "state": "visible",
+        "header_row": 2,
+        "fields": [
+          {
+            "cell": "A2",
+            "name": "序号"
+          },
+          {
+            "cell": "B2",
+            "name": "主要诊断编码"
+          },
+          {
+            "cell": "C2",
+            "name": "主要诊断名称"
+          },
+          {
+            "cell": "D2",
+            "name": "主要手术操作编码"
+          },
+          {
+            "cell": "E2",
+            "name": "主要手术操作名称"
+          }
+        ],
+        "nonempty_rows": 129,
+        "data_rows": 127,
+        "cells": 447,
+        "formulas": 0,
+        "merged_ranges": [
+          "A1:E1"
+        ]
+      }
+    ],
+    "defined_names": [
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "1",
+        "hidden": "1",
+        "text": "二、并项规则下的核心病种!$B$2:$H$1727"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "5",
+        "hidden": "1",
+        "text": "附表—结核耐药诊断!$A$1:$B$50"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "6",
+        "hidden": "1",
+        "text": "四、基础规则下的核心病种!$B$2:$F$3270"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "7",
+        "hidden": "1",
+        "text": "五、不纳入分组的主要诊断!$A$3:$B$4745"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "8",
+        "hidden": "1",
+        "text": "五、不纳入分组的主要手术操作!$A$1:$C$4113"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "9",
+        "hidden": "1",
+        "text": "六、基层病种!$A$1:$E$129"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "0",
+        "hidden": "1",
+        "text": "一、先期分组!$A$1:$G$23"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "4",
+        "hidden": "1",
+        "text": "'三、诊断辅助细分-结核类病种'!$C$2:$H$48"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "2",
+        "hidden": "1",
+        "text": "'三、诊断辅助细分-烧伤类病种'!$A$3:$J$28"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "3",
+        "hidden": "1",
+        "text": "'三、诊断辅助细分-肿瘤类病种'!$C$2:$H$44"
+      },
+      {
+        "name": "_xlnm.Print_Area",
+        "localSheetId": "3",
+        "text": "'三、诊断辅助细分-肿瘤类病种'!$A$1:$H$44"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "1",
+        "text": "二、并项规则下的核心病种!$2:$2"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "5",
+        "text": "附表—结核耐药诊断!$2:$2"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "4",
+        "text": "'三、诊断辅助细分-结核类病种'!$2:$2"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "2",
+        "text": "'三、诊断辅助细分-烧伤类病种'!$3:$3"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "3",
+        "text": "'三、诊断辅助细分-肿瘤类病种'!$2:$2"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "6",
+        "text": "四、基础规则下的核心病种!$2:$2"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "8",
+        "text": "五、不纳入分组的主要手术操作!$2:$2"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "7",
+        "text": "五、不纳入分组的主要诊断!$3:$3"
+      }
+    ]
+  },
+  {
+    "file": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+    "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+    "sheets": [
+      {
+        "name": "MDC",
+        "state": "visible",
+        "header_row": 2,
+        "fields": [
+          {
+            "cell": "A2",
+            "name": "MDC编码"
+          },
+          {
+            "cell": "B2",
+            "name": "MDC名称"
+          },
+          {
+            "cell": "C2",
+            "name": "MDC规则"
+          },
+          {
+            "cell": "D2",
+            "name": "排序"
+          }
+        ],
+        "nonempty_rows": 29,
+        "data_rows": 27,
+        "cells": 110,
+        "formulas": 0,
+        "merged_ranges": [
+          "A1:D1"
+        ]
+      },
+      {
+        "name": "ADRG",
+        "state": "visible",
+        "header_row": 1,
+        "fields": [
+          {
+            "cell": "A1",
+            "name": "ADRG编码"
+          },
+          {
+            "cell": "B1",
+            "name": "ADRG名称"
+          },
+          {
+            "cell": "C1",
+            "name": "ADRG规则"
+          },
+          {
+            "cell": "D1",
+            "name": "所属MDC编码"
+          },
+          {
+            "cell": "E1",
+            "name": "MDC内排序"
+          }
+        ],
+        "nonempty_rows": 539,
+        "data_rows": 538,
+        "cells": 2624,
+        "formulas": 0,
+        "merged_ranges": []
+      },
+      {
+        "name": "DRG",
+        "state": "visible",
+        "header_row": 1,
+        "fields": [
+          {
+            "cell": "A1",
+            "name": "DRG"
+          },
+          {
+            "cell": "B1",
+            "name": "DRG名称"
+          },
+          {
+            "cell": "C1",
+            "name": "DRG规则"
+          },
+          {
+            "cell": "D1",
+            "name": "所属ADRG编码"
+          },
+          {
+            "cell": "E1",
+            "name": "所属MDC编码"
+          },
+          {
+            "cell": "F1",
+            "name": "排序"
+          }
+        ],
+        "nonempty_rows": 872,
+        "data_rows": 871,
+        "cells": 4648,
+        "formulas": 0,
+        "merged_ranges": []
+      },
+      {
+        "name": "集合",
+        "state": "visible",
+        "header_row": 1,
+        "fields": [
+          {
+            "cell": "A1",
+            "name": "集合编号"
+          },
+          {
+            "cell": "B1",
+            "name": "ICD编码"
+          },
+          {
+            "cell": "C1",
+            "name": "ICD名称"
+          },
+          {
+            "cell": "D1",
+            "name": "类型编号"
+          }
+        ],
+        "nonempty_rows": 106838,
+        "data_rows": 106837,
+        "cells": 427352,
+        "formulas": 0,
+        "merged_ranges": []
+      },
+      {
+        "name": "CC",
+        "state": "visible",
+        "header_row": 1,
+        "fields": [
+          {
+            "cell": "A1",
+            "name": "疾病编码"
+          },
+          {
+            "cell": "B1",
+            "name": "疾病名称"
+          },
+          {
+            "cell": "C1",
+            "name": "排除表"
+          },
+          {
+            "cell": "D1",
+            "name": "类型"
+          }
+        ],
+        "nonempty_rows": 7919,
+        "data_rows": 7918,
+        "cells": 31676,
+        "formulas": 0,
+        "merged_ranges": []
+      },
+      {
+        "name": "排除表",
+        "state": "visible",
+        "header_row": 1,
+        "fields": [
+          {
+            "cell": "A1",
+            "name": "集合编号"
+          },
+          {
+            "cell": "B1",
+            "name": "ICD编码"
+          },
+          {
+            "cell": "C1",
+            "name": "ICD名称"
+          }
+        ],
+        "nonempty_rows": 21037,
+        "data_rows": 21036,
+        "cells": 63111,
+        "formulas": 0,
+        "merged_ranges": []
+      }
+    ],
+    "defined_names": [
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "1",
+        "hidden": "1",
+        "text": "ADRG!$G$1:$H$539"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "4",
+        "hidden": "1",
+        "text": "CC!$A$1:$D$7919"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "2",
+        "hidden": "1",
+        "text": "DRG!$A$1:$F$872"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "0",
+        "hidden": "1",
+        "text": "MDC!$A$2:$D$29"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "3",
+        "hidden": "1",
+        "text": "集合!$A$1:$D$106838"
+      },
+      {
+        "name": "_xlnm._FilterDatabase",
+        "localSheetId": "5",
+        "hidden": "1",
+        "text": "排除表!$A$1:$C$21037"
+      }
+    ]
+  }
+]

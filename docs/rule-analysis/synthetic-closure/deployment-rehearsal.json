@@ -1,0 +1,16 @@
+{
+  "format_version": "synthetic-deployment-rehearsal-1",
+  "status": "test_only",
+  "package_revision": "synthetic-2026-09-19",
+  "steps": [
+    {"step": "stage", "result": "passed", "evidence": "artifact_hash_checked"},
+    {"step": "verify_signature", "result": "passed", "evidence": "synthetic-signature"},
+    {"step": "health_check", "result": "passed", "evidence": "synthetic-health"},
+    {"step": "atomic_activate", "result": "passed", "evidence": "pointer_revision_changed"},
+    {"step": "rollback", "result": "passed", "evidence": "previous_revision_restored"}
+  ],
+  "active_revision_after_rehearsal": "synthetic-previous",
+  "audit_events": 5,
+  "production_ready": false,
+  "limitations": ["No production registry, private signing key, service endpoint, or real deployment was used."]
+}

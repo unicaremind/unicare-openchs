@@ -1,0 +1,258 @@
+{
+  "audit_version": "0.1.0",
+  "source_rows": 151411,
+  "production_ready": false,
+  "global_blockers": [
+    "execution_semantics_unverified",
+    "code_dictionary_unpinned",
+    "golden_cases_missing",
+    "redistribution_terms_unresolved"
+  ],
+  "diagnostic_counts": {
+    "E_MIXED_PRECEDENCE": 23,
+    "S_BLANK_PROCEDURE": 3371,
+    "S_CC_EXCLUSION": 8181,
+    "S_CODE_MATCH": 10109,
+    "S_COMBINATION": 1865,
+    "S_COUNT": 1,
+    "S_ELIGIBILITY": 8853,
+    "S_EMPTY_RULE": 565,
+    "S_FIELD_MAPPING": 102,
+    "S_LIST_MEMBERSHIP": 322,
+    "S_LITERAL_RULE": 1,
+    "S_NOTE": 53,
+    "S_NO_EXCLUSION": 14,
+    "S_PAIRED_DIAGNOSIS": 4,
+    "S_PRIMARY_CARE": 127,
+    "S_RANGE": 61,
+    "S_RELATED_SCOPE": 471,
+    "S_SENTINEL": 3,
+    "W_NORMALIZED": 1
+  },
+  "sheets": [
+    {
+      "name": "一、先期分组",
+      "rows": 23,
+      "kinds": {
+        "title": 2,
+        "header": 1,
+        "rule": 19,
+        "section_header": 1
+      },
+      "syntax": {
+        "not_applicable": 4,
+        "parsed": 19
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "二、并项规则下的核心病种",
+      "rows": 1727,
+      "kinds": {
+        "title": 1,
+        "header": 1,
+        "rule": 1725
+      },
+      "syntax": {
+        "not_applicable": 2,
+        "parsed": 1702,
+        "rejected": 23
+      },
+      "error_rows": 23
+    },
+    {
+      "name": "三、诊断辅助细分-烧伤类病种",
+      "rows": 28,
+      "kinds": {
+        "title": 2,
+        "header": 1,
+        "rule": 25
+      },
+      "syntax": {
+        "not_applicable": 3,
+        "parsed": 25
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "三、诊断辅助细分-肿瘤类病种",
+      "rows": 44,
+      "kinds": {
+        "title": 1,
+        "header": 1,
+        "rule": 42
+      },
+      "syntax": {
+        "not_applicable": 2,
+        "parsed": 42
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "三、诊断辅助细分-结核类病种",
+      "rows": 48,
+      "kinds": {
+        "title": 1,
+        "header": 1,
+        "rule": 46
+      },
+      "syntax": {
+        "not_applicable": 2,
+        "parsed": 46
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "附表—结核耐药诊断",
+      "rows": 50,
+      "kinds": {
+        "title": 1,
+        "header": 1,
+        "set_member": 48
+      },
+      "syntax": {
+        "not_applicable": 2,
+        "parsed": 48
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "四、基础规则下的核心病种",
+      "rows": 3270,
+      "kinds": {
+        "title": 1,
+        "header": 1,
+        "rule": 3268
+      },
+      "syntax": {
+        "not_applicable": 2,
+        "parsed": 3268
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "五、不纳入分组的主要诊断",
+      "rows": 4745,
+      "kinds": {
+        "title": 2,
+        "header": 1,
+        "eligibility_rule": 4742
+      },
+      "syntax": {
+        "not_applicable": 3,
+        "parsed": 4742
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "五、不纳入分组的主要手术操作",
+      "rows": 4113,
+      "kinds": {
+        "title": 1,
+        "header": 1,
+        "eligibility_rule": 4111
+      },
+      "syntax": {
+        "not_applicable": 2,
+        "parsed": 4111
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "六、基层病种",
+      "rows": 129,
+      "kinds": {
+        "title": 1,
+        "header": 1,
+        "rule": 127
+      },
+      "syntax": {
+        "not_applicable": 2,
+        "parsed": 127
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "MDC",
+      "rows": 29,
+      "kinds": {
+        "title": 1,
+        "header": 1,
+        "rule": 27
+      },
+      "syntax": {
+        "not_applicable": 2,
+        "empty": 2,
+        "parsed": 25
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "ADRG",
+      "rows": 539,
+      "kinds": {
+        "header": 1,
+        "rule": 538
+      },
+      "syntax": {
+        "not_applicable": 1,
+        "empty": 25,
+        "parsed": 513
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "DRG",
+      "rows": 872,
+      "kinds": {
+        "header": 1,
+        "rule": 871
+      },
+      "syntax": {
+        "not_applicable": 1,
+        "empty": 538,
+        "parsed": 333
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "集合",
+      "rows": 106838,
+      "kinds": {
+        "header": 1,
+        "set_member": 106837
+      },
+      "syntax": {
+        "not_applicable": 1,
+        "structured": 106837
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "CC",
+      "rows": 7919,
+      "kinds": {
+        "header": 1,
+        "cc_entry": 7918
+      },
+      "syntax": {
+        "not_applicable": 1,
+        "structured": 7918
+      },
+      "error_rows": 0
+    },
+    {
+      "name": "排除表",
+      "rows": 21037,
+      "kinds": {
+        "header": 1,
+        "set_member": 21036
+      },
+      "syntax": {
+        "not_applicable": 1,
+        "structured": 21036
+      },
+      "error_rows": 0
+    }
+  ]
+}

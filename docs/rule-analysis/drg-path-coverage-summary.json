@@ -1,0 +1,87 @@
+{
+  "complete": true,
+  "production_ready": false,
+  "independent_gold_standard": false,
+  "source_sha256": [
+    "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f"
+  ],
+  "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95",
+  "execution_identity": {
+    "source_sha256": "7be18138ced18c4651afde668c410fe31bfdb6d1ec110e8162b826da9fdc3de5",
+    "python_version": "3.12.14",
+    "jsonschema_version": "4.26.0"
+  },
+  "max_attempts_per_terminal": 3000,
+  "max_repair_attempts_per_node": 100000,
+  "max_repair_routes_per_node": 16,
+  "generator_sha256": {
+    "path-coverage.py": "6c8f369ae427aae8f8928415701c0efb5885b9543d08d72b00134b1e4b20e2df",
+    "hierarchy-cases.py": "0785b73115eac8e1de05a427d7919509fe85f378b394e0a559cf510b50ebe5dd"
+  },
+  "cases": 1645,
+  "status_counts": {
+    "ambiguous": 63,
+    "grouped": 1582
+  },
+  "selected_mdc_targets": [
+    "MDCA",
+    "MDCB",
+    "MDCC",
+    "MDCD",
+    "MDCE",
+    "MDCF",
+    "MDCG",
+    "MDCH",
+    "MDCI",
+    "MDCJ",
+    "MDCK",
+    "MDCL",
+    "MDCM",
+    "MDCN",
+    "MDCO",
+    "MDCP",
+    "MDCQ",
+    "MDCR",
+    "MDCS",
+    "MDCT",
+    "MDCU",
+    "MDCV",
+    "MDCW",
+    "MDCX",
+    "MDCY",
+    "MDCZ"
+  ],
+  "seed_gaps": [],
+  "coverage": {
+    "mdc": {
+      "compiled": 26,
+      "counts": {
+        "reached": 26
+      }
+    },
+    "adrg": {
+      "compiled": 513,
+      "counts": {
+        "reached": 513
+      }
+    },
+    "drg": {
+      "compiled": 846,
+      "counts": {
+        "reached": 846
+      }
+    }
+  },
+  "limits": [
+    "synthetic witnesses, not independent expected outcomes",
+    "no witness is not proof of unreachability",
+    "matched MDC includes attempted entries that may later fall through",
+    "finite code sampling and demographic/complication variants, not exhaustive search",
+    "no OpenDRG execution or equivalence claim in this run"
+  ],
+  "output_sha256": {
+    "cases.jsonl": "a421da00e5c679564247b460be630c9246d8fd539afd440d8ac4c633a46e2574",
+    "observations.jsonl": "49b6ec59587951d1b99af3bd86fffe2afd59330b959d8b9291de8a8e30ac4d29",
+    "node-coverage.json": "41816a5230f7c886de87dd047c2a35ba3843d2199453f5089cf3f8c31ad75b51"
+  }
+}

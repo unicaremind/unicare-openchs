@@ -1,0 +1,34 @@
+name: openchs-community
+services:
+  api:
+    image: openchs-api:local
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.api
+    environment:
+      OPENCHS_FACT_PROVIDERS: ${OPENCHS_FACT_PROVIDERS:-}
+    volumes:
+      - type: bind
+        source: ${OPENCHS_PACKAGE_DIR:?Set an absolute path to an executable rule package}
+        target: /rules
+        read_only: true
+        bind:
+          create_host_path: false
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  web:
+    image: openchs-web:local
+    build:
+      context: ../frontend
+    environment:
+      OPENCHS_API_URL: http://api:8080
+    ports:
+      - "127.0.0.1:${OPENCHS_WEB_PORT:-3000}:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]

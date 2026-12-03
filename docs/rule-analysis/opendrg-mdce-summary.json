@@ -1,0 +1,164 @@
+{
+  "cases": 1427,
+  "production_ready": false,
+  "official_gold_standard": false,
+  "package_artifact_hash": "0714ec4893c4aac097a2ae03a46b86188299da87277c683a7224f9c189b20f73",
+  "reference_sha256": [
+    "606c42a67bbdcd8e66c53f066b7611e8420ed39956cf7a35cb05e9ec0df9098e"
+  ],
+  "input_sha256": {
+    "cases.jsonl": "ae5819d0bb27ede3338bbcf6112d6a15b8065cc40c1b9f4ecd6e35cd07a79324",
+    "reference-results.jsonl": "2067e73db87c72986374b4c5be30783befc958ac6a17359204e091ffbab53e18",
+    "openchs-results.jsonl": "a55733161d65402b0691a2f1f0b0c55797806dd5ec81a11c6fef0702e8d58d28"
+  },
+  "coverage": {
+    "mdc": {
+      "compiled": 1,
+      "reached": [
+        "MDCE"
+      ],
+      "unreached": []
+    },
+    "adrg": {
+      "compiled": 29,
+      "reached": [
+        "EB1",
+        "EB2",
+        "EC1",
+        "EC2",
+        "ED1",
+        "EJ1",
+        "EK1",
+        "EK2",
+        "EK3",
+        "EL1",
+        "EM1",
+        "EM2",
+        "EN1",
+        "EQY",
+        "ER1",
+        "ER2",
+        "ES1",
+        "ES2",
+        "ES3",
+        "ES4",
+        "ET1",
+        "ET2",
+        "EU1",
+        "EV1",
+        "EW1",
+        "EX1",
+        "EX2",
+        "EX3",
+        "EZ1"
+      ],
+      "unreached": []
+    },
+    "drg": {
+      "compiled": 68,
+      "reached": [
+        "EB10",
+        "EB19",
+        "EB29",
+        "EC19",
+        "EC29",
+        "ED11",
+        "ED13",
+        "ED15",
+        "EJ11",
+        "EJ15",
+        "EK11",
+        "EK13",
+        "EK15",
+        "EK1G",
+        "EK21",
+        "EK23",
+        "EK25",
+        "EK31",
+        "EK33",
+        "EK35",
+        "EK3E",
+        "EK3F",
+        "EK3G",
+        "EL19",
+        "EM11",
+        "EM15",
+        "EM1G",
+        "EM29",
+        "EN13",
+        "EN15",
+        "EN1F",
+        "EQY",
+        "ER11",
+        "ER15",
+        "ER23",
+        "ER25",
+        "ES11",
+        "ES13",
+        "ES15",
+        "ES23",
+        "ES25",
+        "ES31",
+        "ES35",
+        "ES41",
+        "ES43",
+        "ES45",
+        "ES4E",
+        "ES4F",
+        "ES4G",
+        "ET13",
+        "ET15",
+        "ET23",
+        "ET25",
+        "EU13",
+        "EU15",
+        "EV19",
+        "EW11",
+        "EW13",
+        "EW15",
+        "EW1G",
+        "EX13",
+        "EX15",
+        "EX29",
+        "EX2D",
+        "EX39",
+        "EX3H",
+        "EZ13",
+        "EZ15"
+      ],
+      "unreached": []
+    }
+  },
+  "adapters": {
+    "csv_result": {
+      "counts": {
+        "match": 1387,
+        "difference": 32,
+        "outside_mdce_scope": 4,
+        "input_not_comparable": 4
+      },
+      "difference_pairs": {
+        "['grouped', 'EK13'] -> ['grouped', 'EK1G']": 4,
+        "['grouped', 'EK11'] -> ['grouped', 'EK1G']": 8,
+        "['grouped', 'EM11'] -> ['grouped', 'EM1G']": 8,
+        "['grouped', 'EW13'] -> ['grouped', 'EW1G']": 4,
+        "['grouped', 'EW11'] -> ['grouped', 'EW1G']": 8
+      }
+    },
+    "secondary_facts_result": {
+      "counts": {
+        "match": 1387,
+        "difference": 32,
+        "outside_mdce_scope": 4,
+        "input_not_comparable": 4
+      },
+      "difference_pairs": {
+        "['grouped', 'EK13'] -> ['grouped', 'EK1G']": 4,
+        "['grouped', 'EK11'] -> ['grouped', 'EK1G']": 8,
+        "['grouped', 'EM11'] -> ['grouped', 'EM1G']": 8,
+        "['grouped', 'EW13'] -> ['grouped', 'EW1G']": 4,
+        "['grouped', 'EW11'] -> ['grouped', 'EW1G']": 8
+      }
+    }
+  }
+}

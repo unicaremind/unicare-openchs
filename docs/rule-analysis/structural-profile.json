@@ -1,0 +1,891 @@
+{
+  "profile_version": "0.1.0",
+  "basis": "regenerated source-row audit; structural evidence only",
+  "sources": {
+    "304d49bda67940e89dd9e401b01ae672.xlsx": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+    "e8b3d9e98f0a43b0823fe5d31758c891.xlsx": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f"
+  },
+  "audit_rows_sha256": "b09e63b51ce278dd311067ab41ef669f6754793e6b31e9f06dbf49c6ef0ebf8e",
+  "source_rows": 151411,
+  "drg": {
+    "sets_by_type": {
+      "DI": 315,
+      "OP": 319
+    },
+    "exclusion_sets": 148,
+    "cc_entries_by_type": {
+      "CC": 6337,
+      "MCC": 1581
+    },
+    "empty_rules_by_level": {
+      "ADRG": 25,
+      "DRG": 538,
+      "MDC": 2
+    },
+    "adrg_child_count_histogram": {
+      "1": 314,
+      "2": 142,
+      "3": 62,
+      "4": 16,
+      "5": 1,
+      "6": 3
+    },
+    "single_child_empty": 314,
+    "multiple_children_with_empty": 224,
+    "every_parent_has_exactly_one_empty_child": true,
+    "every_empty_child_is_last_by_source_priority": true,
+    "blank_adrgs": [
+      {
+        "code": "000",
+        "parent": "0000",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 2,
+          "cells": [
+            "A2",
+            "D2",
+            "E2"
+          ]
+        }
+      },
+      {
+        "code": "B00",
+        "parent": "MDCB",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 57,
+          "cells": [
+            "A57",
+            "D57",
+            "E57"
+          ]
+        }
+      },
+      {
+        "code": "C00",
+        "parent": "MDCC",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 81,
+          "cells": [
+            "A81",
+            "D81",
+            "E81"
+          ]
+        }
+      },
+      {
+        "code": "D00",
+        "parent": "MDCD",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 120,
+          "cells": [
+            "A120",
+            "D120",
+            "E120"
+          ]
+        }
+      },
+      {
+        "code": "E00",
+        "parent": "MDCE",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 150,
+          "cells": [
+            "A150",
+            "D150",
+            "E150"
+          ]
+        }
+      },
+      {
+        "code": "F00",
+        "parent": "MDCF",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 199,
+          "cells": [
+            "A199",
+            "D199",
+            "E199"
+          ]
+        }
+      },
+      {
+        "code": "G00",
+        "parent": "MDCG",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 230,
+          "cells": [
+            "A230",
+            "D230",
+            "E230"
+          ]
+        }
+      },
+      {
+        "code": "H00",
+        "parent": "MDCH",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 252,
+          "cells": [
+            "A252",
+            "D252",
+            "E252"
+          ]
+        }
+      },
+      {
+        "code": "I00",
+        "parent": "MDCI",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 293,
+          "cells": [
+            "A293",
+            "D293",
+            "E293"
+          ]
+        }
+      },
+      {
+        "code": "J00",
+        "parent": "MDCJ",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 315,
+          "cells": [
+            "A315",
+            "D315",
+            "E315"
+          ]
+        }
+      },
+      {
+        "code": "K00",
+        "parent": "MDCK",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 332,
+          "cells": [
+            "A332",
+            "D332",
+            "E332"
+          ]
+        }
+      },
+      {
+        "code": "L00",
+        "parent": "MDCL",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 353,
+          "cells": [
+            "A353",
+            "D353",
+            "E353"
+          ]
+        }
+      },
+      {
+        "code": "M00",
+        "parent": "MDCM",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 363,
+          "cells": [
+            "A363",
+            "D363",
+            "E363"
+          ]
+        }
+      },
+      {
+        "code": "N00",
+        "parent": "MDCN",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 379,
+          "cells": [
+            "A379",
+            "D379",
+            "E379"
+          ]
+        }
+      },
+      {
+        "code": "O00",
+        "parent": "MDCO",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 400,
+          "cells": [
+            "A400",
+            "D400",
+            "E400"
+          ]
+        }
+      },
+      {
+        "code": "P00",
+        "parent": "MDCP",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 417,
+          "cells": [
+            "A417",
+            "D417",
+            "E417"
+          ]
+        }
+      },
+      {
+        "code": "Q00",
+        "parent": "MDCQ",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 435,
+          "cells": [
+            "A435",
+            "D435",
+            "E435"
+          ]
+        }
+      },
+      {
+        "code": "R00",
+        "parent": "MDCR",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 472,
+          "cells": [
+            "A472",
+            "D472",
+            "E472"
+          ]
+        }
+      },
+      {
+        "code": "S00",
+        "parent": "MDCS",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 483,
+          "cells": [
+            "A483",
+            "D483",
+            "E483"
+          ]
+        }
+      },
+      {
+        "code": "T00",
+        "parent": "MDCT",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 497,
+          "cells": [
+            "A497",
+            "D497",
+            "E497"
+          ]
+        }
+      },
+      {
+        "code": "U00",
+        "parent": "MDCU",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 501,
+          "cells": [
+            "A501",
+            "D501",
+            "E501"
+          ]
+        }
+      },
+      {
+        "code": "V00",
+        "parent": "MDCV",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 511,
+          "cells": [
+            "A511",
+            "D511",
+            "E511"
+          ]
+        }
+      },
+      {
+        "code": "W00",
+        "parent": "MDCW",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 519,
+          "cells": [
+            "A519",
+            "D519",
+            "E519"
+          ]
+        }
+      },
+      {
+        "code": "X00",
+        "parent": "MDCX",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 530,
+          "cells": [
+            "A530",
+            "D530",
+            "E530"
+          ]
+        }
+      },
+      {
+        "code": "Y00",
+        "parent": "MDCY",
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 533,
+          "cells": [
+            "A533",
+            "D533",
+            "E533"
+          ]
+        }
+      }
+    ]
+  },
+  "dip": {
+    "core_rows_by_category": {
+      "BX": 1725,
+      "FZ": 113,
+      "JC": 3268,
+      "XQ": 19
+    },
+    "core_rows_total": 5125,
+    "procedure_actions": {
+      "conditional_principal_procedure": 7,
+      "conservative_view": 4017,
+      "invalid_principal_procedure": 87
+    },
+    "mixed_precedence": [
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 34,
+          "cells": [
+            "A34",
+            "B34",
+            "C34",
+            "D34",
+            "E34",
+            "F34",
+            "G34",
+            "H34"
+          ]
+        },
+        "cell": "G34",
+        "expression": "25.5905+40.3x00x005|40.5900x011|40.5901|40.5903"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 36,
+          "cells": [
+            "A36",
+            "B36",
+            "C36",
+            "D36",
+            "E36",
+            "F36",
+            "G36",
+            "H36"
+          ]
+        },
+        "cell": "G36",
+        "expression": "25.5905+40.3x00x005|40.5900x011|40.5901|40.5903"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 122,
+          "cells": [
+            "A122",
+            "B122",
+            "C122",
+            "D122",
+            "E122",
+            "F122",
+            "G122",
+            "H122"
+          ]
+        },
+        "cell": "G122",
+        "expression": "32.2001+40.5905|40.5906"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 123,
+          "cells": [
+            "A123",
+            "B123",
+            "C123",
+            "D123",
+            "E123",
+            "F123",
+            "G123",
+            "H123"
+          ]
+        },
+        "cell": "G123",
+        "expression": "32.3001+40.5905|40.5906"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 179,
+          "cells": [
+            "A179",
+            "B179",
+            "C179",
+            "D179",
+            "E179",
+            "F179",
+            "G179",
+            "H179"
+          ]
+        },
+        "cell": "G179",
+        "expression": "65.6100|66.5100+40.5910"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 182,
+          "cells": [
+            "A182",
+            "B182",
+            "C182",
+            "D182",
+            "E182",
+            "F182",
+            "G182",
+            "H182"
+          ]
+        },
+        "cell": "G182",
+        "expression": "65.6300|66.5102+40.5912"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 202,
+          "cells": [
+            "A202",
+            "B202",
+            "C202",
+            "D202",
+            "E202",
+            "F202",
+            "G202",
+            "H202"
+          ]
+        },
+        "cell": "G202",
+        "expression": "40.5912+45.5100x001|56.5102"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 354,
+          "cells": [
+            "A354",
+            "B354",
+            "C354",
+            "D354",
+            "E354",
+            "F354",
+            "G354",
+            "H354"
+          ]
+        },
+        "cell": "G354",
+        "expression": "65.6300|66.5102+54.5100x009"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 457,
+          "cells": [
+            "A457",
+            "B457",
+            "C457",
+            "D457",
+            "E457",
+            "F457",
+            "G457",
+            "H457"
+          ]
+        },
+        "cell": "G457",
+        "expression": "14.2402|14.2900x001|14.2900x002|14.2900x004|14.3400|14.5400x001+14.5904|14.7903|14.7905"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 517,
+          "cells": [
+            "A517",
+            "B517",
+            "C517",
+            "D517",
+            "E517",
+            "F517",
+            "G517",
+            "H517"
+          ]
+        },
+        "cell": "G517",
+        "expression": "14.4900x001|14.4901|14.4903+14.9x01"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 519,
+          "cells": [
+            "A519",
+            "B519",
+            "C519",
+            "D519",
+            "E519",
+            "F519",
+            "G519",
+            "H519"
+          ]
+        },
+        "cell": "G519",
+        "expression": "14.2900x001|14.2900x002|14.2900x004|14.3400|14.5200x001|14.5400x001+14.5904|14.7500x004|14.7903|14.7905"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 520,
+          "cells": [
+            "A520",
+            "B520",
+            "C520",
+            "D520",
+            "E520",
+            "F520",
+            "G520",
+            "H520"
+          ]
+        },
+        "cell": "G520",
+        "expression": "14.2900x001|14.2900x002|14.2900x004|14.3400|14.5200x001|14.5400x001+14.5904|14.7500x004|14.7903|14.7905"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 521,
+          "cells": [
+            "A521",
+            "B521",
+            "C521",
+            "D521",
+            "E521",
+            "F521",
+            "G521",
+            "H521"
+          ]
+        },
+        "cell": "G521",
+        "expression": "14.2900x001|14.2900x002|14.2900x004|14.3400|14.5200x001|14.5400x001+14.5904|14.7500x004|14.7903|14.7905"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 526,
+          "cells": [
+            "A526",
+            "B526",
+            "C526",
+            "D526",
+            "E526",
+            "F526",
+            "G526",
+            "H526"
+          ]
+        },
+        "cell": "G526",
+        "expression": "14.2402|14.2900x002|14.2900x004+14.7903|14.7905"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 537,
+          "cells": [
+            "A537",
+            "B537",
+            "C537",
+            "D537",
+            "E537",
+            "F537",
+            "G537",
+            "H537"
+          ]
+        },
+        "cell": "G537",
+        "expression": "14.2402|14.2900x001|14.2900x002|14.2900x004|14.3400|14.5400x001+14.5904|14.7903|14.7905"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 572,
+          "cells": [
+            "A572",
+            "B572",
+            "C572",
+            "D572",
+            "E572",
+            "F572",
+            "G572",
+            "H572"
+          ]
+        },
+        "cell": "G572",
+        "expression": "35.1401+35.2401|35.2400x002"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 1023,
+          "cells": [
+            "A1023",
+            "B1023",
+            "C1023",
+            "D1023",
+            "E1023",
+            "F1023",
+            "G1023",
+            "H1023"
+          ]
+        },
+        "cell": "G1023",
+        "expression": "51.2300|51.8701+51.8806|51.8801"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 1327,
+          "cells": [
+            "A1327",
+            "B1327",
+            "C1327",
+            "D1327",
+            "E1327",
+            "F1327",
+            "G1327",
+            "H1327"
+          ]
+        },
+        "cell": "G1327",
+        "expression": "54.5100x009|54.5101+65.6300"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 1328,
+          "cells": [
+            "A1328",
+            "B1328",
+            "C1328",
+            "D1328",
+            "E1328",
+            "F1328",
+            "G1328",
+            "H1328"
+          ]
+        },
+        "cell": "G1328",
+        "expression": "54.5100x009|54.5101+66.5102"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 1340,
+          "cells": [
+            "A1340",
+            "B1340",
+            "C1340",
+            "D1340",
+            "E1340",
+            "F1340",
+            "G1340",
+            "H1340"
+          ]
+        },
+        "cell": "G1340",
+        "expression": "54.4x10|66.6100x007|68.2912|66.6104|70.3201+54.5100x009|54.5101"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 1344,
+          "cells": [
+            "A1344",
+            "B1344",
+            "C1344",
+            "D1344",
+            "E1344",
+            "F1344",
+            "G1344",
+            "H1344"
+          ]
+        },
+        "cell": "G1344",
+        "expression": "66.4x02+54.5100x009|54.5101"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 1626,
+          "cells": [
+            "A1626",
+            "B1626",
+            "C1626",
+            "D1626",
+            "E1626",
+            "F1626",
+            "G1626",
+            "H1626"
+          ]
+        },
+        "cell": "G1626",
+        "expression": "04.3x13+82.4400x001|82.4501"
+      },
+      {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 1629,
+          "cells": [
+            "A1629",
+            "B1629",
+            "C1629",
+            "D1629",
+            "E1629",
+            "F1629",
+            "G1629",
+            "H1629"
+          ]
+        },
+        "cell": "G1629",
+        "expression": "04.3x13+81.9300x007|82.4400x001|82.4400x002|82.4501"
+      }
+    ]
+  }
+}

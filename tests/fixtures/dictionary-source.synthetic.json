@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0",
+  "dictionaries": {
+    "diagnosis": {
+      "code_system": "synthetic",
+      "version": "test",
+      "provenance": {
+        "publisher": "synthetic-test-only",
+        "release": "hand-authored-diamond",
+        "license": "synthetic-test-only",
+        "upstream_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "nodes": [
+        {"code": "ROOT", "parents": [], "source_coordinates": ["synthetic!A1:C1"]},
+        {"code": "LEFT", "parents": ["ROOT"], "source_coordinates": ["synthetic!A2:C2"]},
+        {"code": "RIGHT", "parents": ["ROOT"], "source_coordinates": ["synthetic!A3:C3"]},
+        {"code": "LEAF", "parents": ["LEFT", "RIGHT"], "source_coordinates": ["synthetic!A4:C4"]},
+        {"code": "ROOT.unrelated", "parents": [], "source_coordinates": ["synthetic!A5:C5"]}
+      ]
+    }
+  }
+}

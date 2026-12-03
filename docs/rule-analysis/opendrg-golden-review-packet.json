@@ -1,0 +1,276 @@
+{
+  "status": "pending_independent_evidence",
+  "eligible_for_pass_rate": 0,
+  "source_attachment_check": "opendrg-official-source-check.json",
+  "requirements": [
+    "Version-matched expected status and group from independent publisher/example or reviewed independent reference",
+    "Pinned diagnosis/procedure dictionary versions",
+    "Evidence reference and digest, reviewer identity, review date, permitted usage scope"
+  ],
+  "cases": [
+    {
+      "id": "EK1.0.age70.mcc",
+      "case": {
+        "age": 70,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "principal_diagnosis": "J18.900",
+        "principal_procedure": "31.7302",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified",
+        "procedures_complete": true,
+        "secondary_diagnoses": [
+          "A00.000x001"
+        ],
+        "secondary_procedures": [],
+        "sex": "male"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "EM1.0.age70.mcc",
+      "case": {
+        "age": 70,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "principal_diagnosis": "A01.000x005+J17.0*",
+        "principal_procedure": "93.9000",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified",
+        "procedures_complete": true,
+        "secondary_diagnoses": [
+          "A19.000"
+        ],
+        "secondary_procedures": [],
+        "sex": "male"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "EW1.0.age70.mcc",
+      "case": {
+        "age": 70,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "principal_diagnosis": "D18.011",
+        "principal_procedure": null,
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified",
+        "procedures_complete": true,
+        "secondary_diagnoses": [
+          "A00.000x001"
+        ],
+        "secondary_procedures": [],
+        "sex": "male"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "count.FL2.ablation_duplicate",
+      "case": {
+        "age": 45,
+        "age_days": 16425,
+        "birth_weight": 3000,
+        "sex": "male",
+        "principal_diagnosis": "A01.000x016+I41.0*",
+        "secondary_diagnoses": [],
+        "principal_procedure": "37.3401",
+        "secondary_procedures": [
+          "37.3401"
+        ],
+        "procedures_complete": true,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "count.FL2.reverse",
+      "case": {
+        "age": 45,
+        "age_days": 16425,
+        "birth_weight": 3000,
+        "sex": "male",
+        "principal_diagnosis": "A01.000x016+I41.0*",
+        "secondary_diagnoses": [],
+        "principal_procedure": "37.3401",
+        "secondary_procedures": [
+          "37.9000x001"
+        ],
+        "procedures_complete": true,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "count.IC2.distinct",
+      "case": {
+        "age": 45,
+        "age_days": 16425,
+        "birth_weight": 3000,
+        "sex": "male",
+        "principal_diagnosis": "M16.900",
+        "secondary_diagnoses": [],
+        "principal_procedure": "81.5100",
+        "secondary_procedures": [
+          "81.5400"
+        ],
+        "procedures_complete": true,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "count.IC2.duplicate",
+      "case": {
+        "age": 45,
+        "age_days": 16425,
+        "birth_weight": 3000,
+        "sex": "male",
+        "principal_diagnosis": "M16.900",
+        "secondary_diagnoses": [],
+        "principal_procedure": "81.5100",
+        "secondary_procedures": [
+          "81.5100"
+        ],
+        "procedures_complete": true,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "route.MDCP.day366",
+      "case": {
+        "age": 0,
+        "age_days": 366,
+        "birth_weight": 3000,
+        "sex": "male",
+        "principal_diagnosis": "J18.900",
+        "secondary_diagnoses": [],
+        "principal_procedure": null,
+        "secondary_procedures": [],
+        "procedures_complete": true,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "set.OP_ALL.01.1300X002",
+      "case": {
+        "age": 45,
+        "age_days": 16425,
+        "birth_weight": 3000,
+        "sex": "male",
+        "principal_diagnosis": "J18.900",
+        "secondary_diagnoses": [],
+        "principal_procedure": "01.1300X002",
+        "secondary_procedures": [],
+        "procedures_complete": true,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "set.OP_ALL.01.1300x002",
+      "case": {
+        "age": 45,
+        "age_days": 16425,
+        "birth_weight": 3000,
+        "sex": "male",
+        "principal_diagnosis": "J18.900",
+        "secondary_diagnoses": [],
+        "principal_procedure": "01.1300x002",
+        "secondary_procedures": [],
+        "procedures_complete": true,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    },
+    {
+      "id": "trauma.S02.400",
+      "case": {
+        "age": 45,
+        "age_days": 16425,
+        "birth_weight": 3000,
+        "sex": "male",
+        "principal_diagnosis": "S02.400",
+        "secondary_diagnoses": [
+          "S24.100x011"
+        ],
+        "principal_procedure": null,
+        "secondary_procedures": [],
+        "procedures_complete": true,
+        "diagnosis_code_system": "research-input",
+        "diagnosis_code_system_version": "unverified",
+        "procedure_code_system": "research-input",
+        "procedure_code_system_version": "unverified"
+      },
+      "synthetic_only": true,
+      "expected": null,
+      "reviewer": null,
+      "evidence": [],
+      "status": "pending_independent_evidence"
+    }
+  ],
+  "limits": "This is a review packet, not golden data. Workbook byte equality and agreement with OpenDRG do not establish independent outcomes."
+}

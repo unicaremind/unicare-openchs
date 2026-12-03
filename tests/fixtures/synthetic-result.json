@@ -1,0 +1,33 @@
+{
+  "system": "DIP",
+  "version": "3.0",
+  "package_revision": "synthetic",
+  "artifact_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "case_schema_version": "1.0-draft",
+  "group": null,
+  "status": "insufficient_data",
+  "reason_codes": [
+    "SYNTHETIC_MISSING_INPUT"
+  ],
+  "trace": [
+    {
+      "sequence": 0,
+      "rule_id": "synthetic",
+      "phase": "early",
+      "outcome": "unknown",
+      "matched": null,
+      "source": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "workbook": "synthetic.xlsx",
+        "sheet": "synthetic",
+        "cells": [
+          "A1"
+        ]
+      },
+      "evidence": [],
+      "reason": "synthetic missing data example"
+    }
+  ],
+  "trace_truncated": false,
+  "details": {}
+}

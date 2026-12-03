@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/validation-case.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["review_status"],
+  "properties": {
+    "review_status": {"enum": ["pending", "synthetic", "reviewed"]},
+    "case": {"type": "object"},
+    "artifact_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "code_dictionary_versions": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
+    "code_dictionary_systems": {"type": "object", "additionalProperties": false,
+      "required": ["diagnosis", "procedure"],
+      "properties": {
+        "diagnosis": {"type": "string", "minLength": 1, "pattern": "^\\S+$"},
+        "procedure": {"type": "string", "minLength": 1, "pattern": "^\\S+$"}
+      }},
+    "reviewer": {"type": "string", "pattern": "\\S"},
+    "evidence": {"type": "array", "items": {"type": "string", "pattern": "\\S"}, "uniqueItems": true},
+    "provenance": {"enum": ["publisher_example", "authorized_reference", "expert_review", "synthetic"]},
+    "deidentified": {"type": "boolean"},
+    "allowed_use": {"type": "string", "pattern": "\\S"},
+    "expected": {
+      "type": "object", "additionalProperties": false,
+      "required": ["system", "status", "group", "candidates", "reason_codes", "missing_paths"],
+      "properties": {
+        "system": {"enum": ["DRG", "DIP"]},
+        "status": {"enum": ["grouped", "ungrouped", "excluded", "invalid_input", "insufficient_data", "ambiguous"]},
+        "group": {"type": ["string", "null"], "minLength": 1},
+        "candidates": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "reason_codes": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "missing_paths": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+      },
+      "allOf": [{
+        "if": {"properties": {"status": {"const": "grouped"}}},
+        "then": {"properties": {"group": {"type": "string", "minLength": 1}}},
+        "else": {"properties": {"group": {"type": "null"}}}
+      }]
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"review_status": {"enum": ["synthetic", "reviewed"]}}},
+      "then": {"required": ["case", "artifact_hash", "code_dictionary_systems", "code_dictionary_versions", "expected", "provenance", "deidentified", "allowed_use"],
+               "properties": {"deidentified": {"const": true}}}
+    },
+    {
+      "if": {"properties": {"review_status": {"const": "reviewed"}}},
+      "then": {"required": ["reviewer", "evidence"],
+               "properties": {"evidence": {"minItems": 1}, "provenance": {"enum": ["publisher_example", "authorized_reference", "expert_review"]}}}
+    },
+    {
+      "if": {"properties": {"review_status": {"const": "synthetic"}}},
+      "then": {"properties": {"provenance": {"const": "synthetic"}}}
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "authorization_id": "dip-deployment-authorization-pending-2026-09-19",
+  "system": "DIP",
+  "status": "pending",
+  "environment": "production",
+  "registry_revision": null,
+  "package_revision": null,
+  "artifact_hash": null,
+  "authorized_tenants": [],
+  "rollback_revision": null,
+  "authorized_by": [],
+  "authorized_at": null,
+  "production_ready": false,
+  "blocking_reasons": [
+    "trusted signed registry is not active",
+    "semantic approval is pending",
+    "independent golden cases are pending",
+    "production deployment and rollback rehearsal are pending"
+  ]
+}

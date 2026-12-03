@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@babel/generator": "7.28.3",
+    "@babel/parser": "7.28.4",
+    "@babel/traverse": "7.28.4",
+    "@babel/types": "7.28.4"
+  },
+  "name": "openchs-opendrg-analysis",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline reference implementation analysis; no production rule package",
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

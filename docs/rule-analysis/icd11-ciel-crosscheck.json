@@ -1,0 +1,21 @@
+{
+  "artifact_kind": "icd11_external_crosscheck",
+  "status": "evidence_only",
+  "production_ready": false,
+  "source_file": "<data-dir>/CIEL_v2025-12-24_export.zip",
+  "source_zip_sha256": "10ab966ba16f832aacb6538f607b353aebd9e4392867eff23b4af6c4ea3ec26a",
+  "export_member": "export.json",
+  "export_member_sha256": "314960f8cf83a9912f07a7aa04f0e0e7c29ab37872e0543d89862856e2bfeec1",
+  "ciel_source_version": "v2025-12-24",
+  "concept_records": 58479,
+  "mapping_records": 297222,
+  "mappings_to_icd11_who": 26111,
+  "who_owner_fields": 86276,
+  "sample_code_occurrences_1A00": 3,
+  "role": "crosscheck_only",
+  "limitations": [
+    "CIEL is an interface terminology mapping export, not the Chinese ICD-11 hierarchy source",
+    "mapping targets do not establish parent-child closure",
+    "CIEL export version does not establish the workbook release or Chinese redistribution license"
+  ]
+}

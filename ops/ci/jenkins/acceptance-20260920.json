@@ -1,0 +1,77 @@
+{
+  "environment": "test",
+  "production_ready": false,
+  "jenkins_build_number": 1,
+  "jenkins_result": "SUCCESS",
+  "build_url": "http://127.0.0.1:18089/job/nhsa-test-acceptance/1/",
+  "anonymous_access_denied": true,
+  "gitee_webhook_enabled": false,
+  "source_lock": {
+    "openchs": "c073dbbe4dbfaf7c8faf590f71b26cd6869f8d36",
+    "unicare": "f6a2b0f7d94958e79cf8488a75bc92016982f7b0",
+    "sdk": "26cf418386f3aaa2daccab57e9adafdde0953989",
+    "contracts": "dee9f640072a3c2c8f4ed9c6323f0bfd1d535ac2"
+  },
+  "status": "passed",
+  "self_hosted_ci_verified": true,
+  "artifact_sha256": "2b802e0397d0a988e938eeab3d14a17963f38bf09b54700c32b52b973c387e40",
+  "unit_tests": 46,
+  "scenarios": [
+    {
+      "scenario": "baseline",
+      "status": "passed",
+      "activity_attempts": [
+        1
+      ],
+      "test_source_authenticated": true,
+      "test_source_inventory_verified": true,
+      "automatic_source_producer": true,
+      "retry_uuid_stable": true,
+      "audit_rows": 1
+    },
+    {
+      "scenario": "rollback",
+      "status": "passed",
+      "activity_attempts": [
+        1,
+        2
+      ],
+      "test_source_authenticated": true,
+      "test_source_inventory_verified": true,
+      "automatic_source_producer": true,
+      "retry_uuid_stable": true,
+      "audit_rows": 1
+    },
+    {
+      "scenario": "timeout",
+      "status": "passed",
+      "activity_attempts": [
+        1,
+        2
+      ],
+      "test_source_authenticated": true,
+      "test_source_inventory_verified": true,
+      "automatic_source_producer": true,
+      "retry_uuid_stable": true,
+      "audit_rows": 1
+    },
+    {
+      "scenario": "crash",
+      "status": "passed",
+      "activity_attempts": [
+        1,
+        2
+      ],
+      "test_source_authenticated": true,
+      "test_source_inventory_verified": true,
+      "automatic_source_producer": true,
+      "retry_uuid_stable": true,
+      "audit_rows": 1
+    }
+  ],
+  "cleanup": "passed",
+  "jenkins_restart_persistence_verified": true,
+  "jenkins_image": "sha256:66ebfe0c8828e442169a77e4b858822f4595f7dd7873bb2f245f3a8696a56427",
+  "data_image": "sha256:4e95ba9706b428e323ddbed4aaf45b2dbe4369a977025da89694d8e9ac47ca94",
+  "evidence_date": "2026-09-20"
+}

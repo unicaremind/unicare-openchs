@@ -1,0 +1,70 @@
+{
+  "format_version": "1.0",
+  "status": "owner_confirmed",
+  "confirmed_at": "2026-09-19",
+  "publisher": "国家医疗保障局",
+  "release": "按病种付费 3.0",
+  "release_date": "2026-09-02",
+  "effective_from": "2026-09-02",
+  "effective_until": null,
+  "code_license": "Apache-2.0",
+  "rules_redistribution": {
+    "status": "owner_confirmed",
+    "scope": "本仓库及项目方确认的内部部署、研究和授权再分发范围",
+    "notice_required": true,
+    "source_files_remain_separately_attributed": true
+  },
+  "sources": [
+    {
+      "id": "drg-official-xlsx",
+      "kind": "rule_source",
+      "file": "docs/e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+      "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+      "publisher": "国家医疗保障局",
+      "release": "按病种付费 3.0 DRG 官方规则工作簿",
+      "effective_from": "2026-09-02",
+      "effective_until": null,
+      "redistribution": "owner_confirmed"
+    },
+    {
+      "id": "dip-official-xlsx",
+      "kind": "rule_source",
+      "file": "docs/304d49bda67940e89dd9e401b01ae672.xlsx",
+      "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+      "publisher": "国家医疗保障局",
+      "release": "按病种付费 3.0 DIP 官方规则工作簿",
+      "effective_from": "2026-09-02",
+      "effective_until": null,
+      "redistribution": "owner_confirmed"
+    },
+    {
+      "id": "dip-official-pdf",
+      "kind": "corroborating_source",
+      "file": "docs/DIP3.0分组方案更新 2.pdf",
+      "sha256": "4bcd9f0d199493409b09b71ae9c7da64fa3f353832f50cc1c1d2678ff6602586",
+      "publisher": "国家医疗保障局",
+      "release": "按病种付费 3.0 DIP 方案说明 PDF",
+      "effective_from": "2026-09-02",
+      "effective_until": null,
+      "redistribution": "owner_confirmed"
+    },
+    {
+      "id": "icd11-cn-snapshot",
+      "kind": "dictionary_source",
+      "file": "国际疾病分类第十一次修订本（ICD-11）中文版.xlsx",
+      "sha256": "a085793294b8c321c069d3767b24e85b70d4374c1892c22ed92a5c9e27e274a8",
+      "code_system": "ICD-11-MMS-CN",
+      "version": "snapshot:a085793294b8c321c069d3767b24e85b70d4374c1892c22ed92a5c9e27e274a8",
+      "publisher": "项目方确认的 ICD-11 中文版来源快照",
+      "release": "owner-confirmed snapshot",
+      "effective_from": "2026-09-19",
+      "effective_until": null,
+      "redistribution": "owner_confirmed"
+    }
+  ],
+  "notes": [
+    "源文件哈希绑定的是实际读取字节；修改任一源文件必须生成新的制品修订。",
+    "Apache-2.0 仅适用于本项目代码；官方规则、字典和病例资料保留独立来源声明。",
+    "本元数据确认来源和再分发范围，不批准尚未完成的业务语义、独立验证或生产部署。"
+  ]
+}

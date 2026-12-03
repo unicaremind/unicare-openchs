@@ -1,0 +1,45 @@
+{
+  "purpose": "UniCare-only integration and acceptance harness for the DIP/NHSA chain. These files import or drive unicare-os (domain.*, unicare_sdk, data_api app.*). They are not part of the community engine, are excluded from the API image, and move out with the UniCare DRG product-line repository. See tests/test_unicare_integration_boundary.py.",
+  "scripts": [
+    "scripts/check_dip_input_outbox.py",
+    "scripts/check_dip_submission_relay.py",
+    "scripts/check_dip_sync_outbox.py",
+    "scripts/check_dip_worker_rehearsal.py",
+    "scripts/check_nhsa_activity_postgres.py",
+    "scripts/check_nhsa_http_chain.py",
+    "scripts/check_nhsa_temporal.py",
+    "scripts/nhsa_recovery_worker.py",
+    "scripts/nhsa_test_source.py",
+    "scripts/prepare_nhsa_source_snapshot.py",
+    "scripts/run_dip_worker_rehearsal.py",
+    "scripts/run_nhsa_ci.py",
+    "scripts/run_nhsa_recovery_rehearsal.py",
+    "scripts/run_nhsa_test_suite.py",
+    "scripts/submit_dip_business_case.py",
+    "scripts/submit_dip_shadow.py"
+  ],
+  "tests": [
+    "tests/dip_shadow_rls_support.py",
+    "tests/test_dip_business_input.py",
+    "tests/test_dip_shadow_entry.py",
+    "tests/test_dip_shadow_persistence.py",
+    "tests/test_dip_shadow_routing.py",
+    "tests/test_dip_shadow_submit.py",
+    "tests/test_dip_submission_relay.py",
+    "tests/test_dip_worker_signing.py",
+    "tests/test_nhsa_ci.py",
+    "tests/test_nhsa_source_snapshot.py",
+    "tests/test_nhsa_test_source.py",
+    "tests/test_nhsa_test_suite.py",
+    "tests/test_unicare_dip_sdk_integration.py",
+    "tests/test_unicare_sdk_integration.py",
+    "tests/test_unicare_workbook_http.py",
+    "tests/workbook_recompute_support.py",
+    "tests/workbook_shadow_rls_support.py",
+    "tests/workbook_shadow_support.py"
+  ],
+  "ci": [
+    ".github/workflows/nhsa-test.yml",
+    "ops/ci/jenkins/build.sh"
+  ]
+}

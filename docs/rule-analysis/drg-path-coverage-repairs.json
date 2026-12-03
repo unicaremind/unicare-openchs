@@ -1,0 +1,486 @@
+{
+  "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95",
+  "synthetic_only": true,
+  "independent_gold_standard": false,
+  "repairs": [
+    {
+      "rule_id": "DRG:ADRG:181",
+      "phase": "adrg",
+      "target": "FQY",
+      "source": {
+        "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+        "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+        "sheet": "ADRG",
+        "cells": [
+          "A181",
+          "C181",
+          "D181",
+          "E181"
+        ]
+      },
+      "attempts": 21,
+      "initial_observations": [
+        {
+          "witness_id": "witness-00511",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:177",
+          "actual_status": "grouped",
+          "actual_group": "FN29",
+          "actual_mdc": "MDCF",
+          "actual_adrg": "FN2",
+          "actual_terminal": "FN29"
+        },
+        {
+          "witness_id": "witness-00512",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:177",
+          "actual_status": "grouped",
+          "actual_group": "FN29",
+          "actual_mdc": "MDCF",
+          "actual_adrg": "FN2",
+          "actual_terminal": "FN29"
+        },
+        {
+          "witness_id": "witness-00513",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:177",
+          "actual_status": "grouped",
+          "actual_group": "FN29",
+          "actual_mdc": "MDCF",
+          "actual_adrg": "FN2",
+          "actual_terminal": "FN29"
+        }
+      ],
+      "witness": {
+        "id": "witness-01537",
+        "case": {
+          "age": 45,
+          "age_days": 16425,
+          "birth_weight": 3000,
+          "sex": "male",
+          "principal_diagnosis": "A01.000x016+I41.0*",
+          "secondary_diagnoses": [],
+          "principal_procedure": "00.5201",
+          "secondary_procedures": [],
+          "procedures_complete": true,
+          "diagnosis_code_system": "research-input",
+          "diagnosis_code_system_version": "unverified",
+          "procedure_code_system": "research-input",
+          "procedure_code_system_version": "unverified"
+        },
+        "synthetic_only": true,
+        "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95"
+      }
+    },
+    {
+      "rule_id": "DRG:ADRG:447",
+      "phase": "adrg",
+      "target": "RM1",
+      "source": {
+        "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+        "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+        "sheet": "ADRG",
+        "cells": [
+          "A447",
+          "B447",
+          "C447",
+          "D447",
+          "E447"
+        ]
+      },
+      "attempts": 3,
+      "initial_observations": [
+        {
+          "witness_id": "witness-01282",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:436",
+          "actual_status": "grouped",
+          "actual_group": "RA15",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RA1",
+          "actual_terminal": "RA15"
+        },
+        {
+          "witness_id": "witness-01283",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:436",
+          "actual_status": "grouped",
+          "actual_group": "RA13",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RA1",
+          "actual_terminal": "RA13"
+        },
+        {
+          "witness_id": "witness-01284",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:436",
+          "actual_status": "grouped",
+          "actual_group": "RA13",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RA1",
+          "actual_terminal": "RA13"
+        }
+      ],
+      "witness": {
+        "id": "witness-01540",
+        "case": {
+          "age": 45,
+          "age_days": 16425,
+          "birth_weight": 3000,
+          "sex": "male",
+          "principal_diagnosis": "C45.706",
+          "secondary_diagnoses": [
+            "Z51.101"
+          ],
+          "principal_procedure": "03.8x01",
+          "secondary_procedures": [
+            "99.2500x036"
+          ],
+          "procedures_complete": true,
+          "diagnosis_code_system": "research-input",
+          "diagnosis_code_system_version": "unverified",
+          "procedure_code_system": "research-input",
+          "procedure_code_system_version": "unverified"
+        },
+        "synthetic_only": true,
+        "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95"
+      }
+    },
+    {
+      "rule_id": "DRG:ADRG:448",
+      "phase": "adrg",
+      "target": "RM2",
+      "source": {
+        "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+        "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+        "sheet": "ADRG",
+        "cells": [
+          "A448",
+          "B448",
+          "C448",
+          "D448",
+          "E448"
+        ]
+      },
+      "attempts": 3,
+      "initial_observations": [
+        {
+          "witness_id": "witness-01285",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:436",
+          "actual_status": "grouped",
+          "actual_group": "RA15",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RA1",
+          "actual_terminal": "RA15"
+        },
+        {
+          "witness_id": "witness-01286",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:436",
+          "actual_status": "grouped",
+          "actual_group": "RA13",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RA1",
+          "actual_terminal": "RA13"
+        },
+        {
+          "witness_id": "witness-01287",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:436",
+          "actual_status": "grouped",
+          "actual_group": "RA13",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RA1",
+          "actual_terminal": "RA13"
+        }
+      ],
+      "witness": {
+        "id": "witness-01543",
+        "case": {
+          "age": 45,
+          "age_days": 16425,
+          "birth_weight": 3000,
+          "sex": "male",
+          "principal_diagnosis": "C45.706",
+          "secondary_diagnoses": [],
+          "principal_procedure": "03.8x01",
+          "secondary_procedures": [],
+          "procedures_complete": true,
+          "diagnosis_code_system": "research-input",
+          "diagnosis_code_system_version": "unverified",
+          "procedure_code_system": "research-input",
+          "procedure_code_system_version": "unverified"
+        },
+        "synthetic_only": true,
+        "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95"
+      }
+    },
+    {
+      "rule_id": "DRG:ADRG:461",
+      "phase": "adrg",
+      "target": "RQ1",
+      "source": {
+        "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+        "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+        "sheet": "ADRG",
+        "cells": [
+          "A461",
+          "B461",
+          "C461",
+          "D461",
+          "E461"
+        ]
+      },
+      "attempts": 46,
+      "initial_observations": [
+        {
+          "witness_id": "witness-01324",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:446",
+          "actual_status": "grouped",
+          "actual_group": "RL55",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RL5",
+          "actual_terminal": "RL55"
+        },
+        {
+          "witness_id": "witness-01325",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:446",
+          "actual_status": "grouped",
+          "actual_group": "RL53",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RL5",
+          "actual_terminal": "RL53"
+        },
+        {
+          "witness_id": "witness-01326",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:446",
+          "actual_status": "grouped",
+          "actual_group": "RL53",
+          "actual_mdc": "MDCR",
+          "actual_adrg": "RL5",
+          "actual_terminal": "RL53"
+        }
+      ],
+      "witness": {
+        "id": "witness-01546",
+        "case": {
+          "age": 45,
+          "age_days": 16425,
+          "birth_weight": 3000,
+          "sex": "male",
+          "principal_diagnosis": "Z51.000x013",
+          "secondary_diagnoses": [],
+          "principal_procedure": "99.2500x036",
+          "secondary_procedures": [],
+          "procedures_complete": true,
+          "diagnosis_code_system": "research-input",
+          "diagnosis_code_system_version": "unverified",
+          "procedure_code_system": "research-input",
+          "procedure_code_system_version": "unverified"
+        },
+        "synthetic_only": true,
+        "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95"
+      }
+    },
+    {
+      "rule_id": "DRG:ADRG:513",
+      "phase": "adrg",
+      "target": "WB2",
+      "source": {
+        "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+        "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+        "sheet": "ADRG",
+        "cells": [
+          "A513",
+          "B513",
+          "C513",
+          "D513",
+          "E513"
+        ]
+      },
+      "attempts": 409,
+      "initial_observations": [
+        {
+          "witness_id": "witness-01465",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:512",
+          "actual_status": "grouped",
+          "actual_group": "WB19",
+          "actual_mdc": "MDCW",
+          "actual_adrg": "WB1",
+          "actual_terminal": "WB19"
+        },
+        {
+          "witness_id": "witness-01466",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:512",
+          "actual_status": "grouped",
+          "actual_group": "WB19",
+          "actual_mdc": "MDCW",
+          "actual_adrg": "WB1",
+          "actual_terminal": "WB19"
+        },
+        {
+          "witness_id": "witness-01467",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:ADRG:512",
+          "actual_status": "grouped",
+          "actual_group": "WB19",
+          "actual_mdc": "MDCW",
+          "actual_adrg": "WB1",
+          "actual_terminal": "WB19"
+        }
+      ],
+      "witness": {
+        "id": "witness-01549",
+        "case": {
+          "age": 45,
+          "age_days": 16425,
+          "birth_weight": 3000,
+          "sex": "male",
+          "principal_diagnosis": "T20.300",
+          "secondary_diagnoses": [
+            "T31.100"
+          ],
+          "principal_procedure": "04.0408",
+          "secondary_procedures": [],
+          "procedures_complete": true,
+          "diagnosis_code_system": "research-input",
+          "diagnosis_code_system_version": "unverified",
+          "procedure_code_system": "research-input",
+          "procedure_code_system_version": "unverified"
+        },
+        "synthetic_only": true,
+        "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95"
+      }
+    },
+    {
+      "rule_id": "DRG:DRG:616",
+      "phase": "drg",
+      "target": "OB15",
+      "source": {
+        "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+        "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+        "sheet": "DRG",
+        "cells": [
+          "A616",
+          "B616",
+          "C616",
+          "D616",
+          "E616",
+          "F616"
+        ]
+      },
+      "attempts": 129,
+      "initial_observations": [
+        {
+          "witness_id": "witness-01090",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:DRG:615",
+          "actual_status": "grouped",
+          "actual_group": "OB11",
+          "actual_mdc": "MDCO",
+          "actual_adrg": "OB1",
+          "actual_terminal": "OB11"
+        },
+        {
+          "witness_id": "witness-01628",
+          "classification": "reached",
+          "blocking_rule_id": null,
+          "actual_status": "grouped",
+          "actual_group": "OB15",
+          "actual_mdc": "MDCO",
+          "actual_adrg": "OB1",
+          "actual_terminal": "OB15"
+        }
+      ],
+      "witness": {
+        "id": "witness-01628",
+        "case": {
+          "age": 45,
+          "age_days": 16425,
+          "birth_weight": 3000,
+          "sex": "female",
+          "principal_diagnosis": "O00.105",
+          "secondary_diagnoses": [],
+          "principal_procedure": "74.9900",
+          "secondary_procedures": [
+            "38.8609"
+          ],
+          "procedures_complete": true,
+          "diagnosis_code_system": "research-input",
+          "diagnosis_code_system_version": "unverified",
+          "procedure_code_system": "research-input",
+          "procedure_code_system_version": "unverified"
+        },
+        "synthetic_only": true,
+        "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95"
+      }
+    },
+    {
+      "rule_id": "DRG:DRG:618",
+      "phase": "drg",
+      "target": "OB25",
+      "source": {
+        "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+        "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+        "sheet": "DRG",
+        "cells": [
+          "A618",
+          "B618",
+          "C618",
+          "D618",
+          "E618",
+          "F618"
+        ]
+      },
+      "attempts": 129,
+      "initial_observations": [
+        {
+          "witness_id": "witness-01093",
+          "classification": "preempted",
+          "blocking_rule_id": "DRG:DRG:617",
+          "actual_status": "grouped",
+          "actual_group": "OB21",
+          "actual_mdc": "MDCO",
+          "actual_adrg": "OB2",
+          "actual_terminal": "OB21"
+        },
+        {
+          "witness_id": "witness-01629",
+          "classification": "reached",
+          "blocking_rule_id": null,
+          "actual_status": "grouped",
+          "actual_group": "OB25",
+          "actual_mdc": "MDCO",
+          "actual_adrg": "OB2",
+          "actual_terminal": "OB25"
+        }
+      ],
+      "witness": {
+        "id": "witness-01629",
+        "case": {
+          "age": 45,
+          "age_days": 16425,
+          "birth_weight": 3000,
+          "sex": "female",
+          "principal_diagnosis": "O00.105",
+          "secondary_diagnoses": [],
+          "principal_procedure": "74.0x00",
+          "secondary_procedures": [],
+          "procedures_complete": true,
+          "diagnosis_code_system": "research-input",
+          "diagnosis_code_system_version": "unverified",
+          "procedure_code_system": "research-input",
+          "procedure_code_system_version": "unverified"
+        },
+        "synthetic_only": true,
+        "artifact_hash": "614a09834a1e98819169591a46bb4e113a652d3e39eec87be90eea026dca3e95"
+      }
+    }
+  ]
+}

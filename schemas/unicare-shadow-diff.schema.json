@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/unicare-shadow-diff.schema.json",
+  "type": "object", "additionalProperties": false,
+  "properties": {
+    "tenant_id_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "encounter_id_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "system": {"enum": ["DRG", "DIP"]},
+    "opendrg": {"type": ["object", "null"]},
+    "openchs": {"type": ["object", "null"]},
+    "changed_fields": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "package_revision": {"type": "string", "minLength": 1},
+    "artifact_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decision": {"enum": ["shadow_only", "canary_candidate", "blocked"]}
+  },
+  "required": ["tenant_id_hash", "encounter_id_hash", "system", "opendrg", "openchs", "changed_fields", "package_revision", "artifact_hash", "decision"]
+}

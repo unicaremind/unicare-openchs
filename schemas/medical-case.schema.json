@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/medical-case.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "principal_diagnosis": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^\\S+(?![\\s\\S])"
+    },
+    "secondary_diagnoses": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 128,
+        "pattern": "^\\S+(?![\\s\\S])"
+      }
+    },
+    "diagnoses_complete": {
+      "type": "boolean",
+      "description": "Explicit diagnosis completeness; when omitted, legacy array/null semantics apply."
+    },
+    "principal_procedure": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^\\S+(?![\\s\\S])"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "secondary_procedures": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 128,
+        "pattern": "^\\S+(?![\\s\\S])"
+      }
+    },
+    "procedures_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "age": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "age_days": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "birth_weight": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "sex": {
+      "enum": [
+        "male",
+        "female",
+        "other",
+        "unknown",
+        null
+      ]
+    },
+    "discharge_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "discharge_status_code_system": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "discharge_status_code_system_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "discharge_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "diagnosis_code_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "diagnosis_code_system_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "procedure_code_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "procedure_code_system_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "extensions": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*\\.[a-z][a-z0-9_]*$"
+      }
+    }
+  },
+  "required": [
+    "principal_diagnosis",
+    "diagnosis_code_system",
+    "diagnosis_code_system_version",
+    "procedure_code_system",
+    "procedure_code_system_version"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "required": ["diagnoses_complete"],
+        "properties": {"diagnoses_complete": {"const": true}}
+      },
+      "then": {
+        "required": ["secondary_diagnoses"],
+        "properties": {"secondary_diagnoses": {"type": "array"}}
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "procedures_complete"
+        ],
+        "properties": {
+          "procedures_complete": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "principal_procedure",
+          "secondary_procedures"
+        ],
+        "properties": {
+          "secondary_procedures": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "discharge_status"
+        ],
+        "properties": {
+          "discharge_status": {
+            "type": "string"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "discharge_status_code_system",
+          "discharge_status_code_system_version"
+        ],
+        "properties": {
+          "discharge_status_code_system": {
+            "type": "string",
+            "minLength": 1
+          },
+          "discharge_status_code_system_version": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}

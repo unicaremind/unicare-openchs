@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/group-result.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "system": {
+      "enum": [
+        "DRG",
+        "DIP"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "package_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifact_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "case_schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "status": {
+      "enum": [
+        "grouped",
+        "ungrouped",
+        "excluded",
+        "invalid_input",
+        "insufficient_data",
+        "ambiguous"
+      ]
+    },
+    "reason_codes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "trace": {
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "sequence": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "rule_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "phase": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outcome": {
+            "enum": [
+              "matched",
+              "not_matched",
+              "unknown",
+              "skipped"
+            ]
+          },
+          "matched": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "workbook": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sheet": {
+                "type": "string",
+                "minLength": 1
+              },
+              "cells": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Z]+[1-9][0-9]*$"
+                }
+              }
+            },
+            "required": [
+              "sha256",
+              "workbook",
+              "sheet",
+              "cells"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "case_path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "case_path",
+                "reason"
+              ]
+            }
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "sequence",
+          "rule_id",
+          "phase",
+          "outcome",
+          "matched",
+          "source",
+          "evidence",
+          "reason"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "outcome": {
+                  "const": "matched"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "matched": {
+                  "const": true
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "outcome": {
+                  "const": "not_matched"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "matched": {
+                  "const": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "outcome": {
+                  "const": "unknown"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "matched": {
+                  "const": null
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "outcome": {
+                  "const": "skipped"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "matched": {
+                  "const": null
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "trace_truncated": {
+      "type": "boolean"
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "trace_summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["total", "returned", "omitted", "reason", "decision_events_complete"],
+          "properties": {
+            "total": {"type": "integer", "minimum": 1},
+            "returned": {"type": "integer", "minimum": 0, "maximum": 1000},
+            "omitted": {"type": "integer", "minimum": 1},
+            "reason": {"const": "TRACE_EVENT_LIMIT"},
+            "decision_events_complete": {"type": "boolean"}
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "system",
+    "version",
+    "package_revision",
+    "artifact_hash",
+    "case_schema_version",
+    "group",
+    "status",
+    "reason_codes",
+    "trace",
+    "trace_truncated",
+    "details"
+  ],
+  "allOf": [
+    {
+      "if": {"properties": {"trace_truncated": {"const": true}}},
+      "then": {"properties": {"details": {"required": ["trace_summary"]}}},
+      "else": {"properties": {"details": {"not": {"required": ["trace_summary"]}}}}
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "grouped"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "group": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "group": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

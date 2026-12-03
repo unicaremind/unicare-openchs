@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/rule-package.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "system": {
+      "enum": [
+        "DRG",
+        "DIP"
+      ]
+    },
+    "rule_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "package_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "region": {
+      "type": "string",
+      "minLength": 1
+    },
+    "care_setting": {
+      "type": "string",
+      "minLength": 1
+    },
+    "engine_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "compiler_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dsl_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "case_schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_sha256": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "artifact_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "effective_until": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "code_dictionary_systems": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "diagnosis": {"type": "string", "minLength": 1, "pattern": "^\\S+$"},
+        "procedure": {"type": "string", "minLength": 1, "pattern": "^\\S+$"}
+      },
+      "required": ["diagnosis", "procedure"]
+    },
+    "code_dictionary_versions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "diagnosis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "procedure": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "diagnosis",
+        "procedure"
+      ]
+    },
+    "semantic_profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_package_hash": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "verified"
+      ]
+    },
+    "production_ready": {
+      "type": "boolean"
+    },
+    "gates": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "syntax": {
+          "type": "boolean"
+        },
+        "references": {
+          "type": "boolean"
+        },
+        "semantics": {
+          "type": "boolean"
+        },
+        "golden_cases": {
+          "type": "boolean"
+        },
+        "source_verified": {
+          "type": "boolean"
+        },
+        "redistribution_reviewed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "syntax",
+        "references",
+        "semantics",
+        "golden_cases",
+        "source_verified",
+        "redistribution_reviewed"
+      ]
+    },
+    "review_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "code_license": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "rules_license": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "system",
+    "rule_version",
+    "package_revision",
+    "region",
+    "care_setting",
+    "engine_version",
+    "compiler_version",
+    "dsl_version",
+    "case_schema_version",
+    "source_sha256",
+    "artifact_hash",
+    "effective_from",
+    "effective_until",
+    "code_dictionary_systems",
+    "code_dictionary_versions",
+    "semantic_profile",
+    "base_package_hash",
+    "status",
+    "production_ready",
+    "gates",
+    "review_evidence",
+    "code_license",
+    "rules_license"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "production_ready": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          },
+          "effective_from": {
+            "type": "string",
+            "format": "date"
+          },
+          "review_evidence": {
+            "minItems": 1
+          },
+          "code_license": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rules_license": {
+            "type": "string",
+            "minLength": 1
+          },
+          "gates": {
+            "properties": {
+              "syntax": {
+                "const": true
+              },
+              "references": {
+                "const": true
+              },
+              "semantics": {
+                "const": true
+              },
+              "golden_cases": {
+                "const": true
+              },
+              "source_verified": {
+                "const": true
+              },
+              "redistribution_reviewed": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

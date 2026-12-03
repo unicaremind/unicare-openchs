@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/cc-mcc-policy.schema.json",
+  "type": "object", "additionalProperties": false,
+  "properties": {
+    "status": {"const": "draft"},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "exclusion_subject": {"const": "principal_diagnosis"},
+    "principal_duplicate": {"enum": ["exclude", "allow"]},
+    "no_exclusion": {"const": "retain"},
+    "matching": {"const": "exact"}
+  },
+  "required": ["status", "source_sha256", "exclusion_subject", "principal_duplicate", "no_exclusion", "matching"]
+}

@@ -1,0 +1,25 @@
+{
+  "dsl_version": "0.1.0",
+  "id": "synthetic:rule:1",
+  "system": "DRG",
+  "phase": "adrg",
+  "priority": 1,
+  "parent": "synthetic-mdc",
+  "when": {
+    "op": "in_set",
+    "field": "principal_procedure",
+    "set": "synthetic-operations"
+  },
+  "action": {
+    "type": "candidate",
+    "target": "synthetic-group"
+  },
+  "source": {
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "workbook": "synthetic.xlsx",
+    "sheet": "synthetic",
+    "cells": [
+      "A1"
+    ]
+  }
+}

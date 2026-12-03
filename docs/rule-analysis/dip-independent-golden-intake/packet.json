@@ -1,0 +1,60 @@
+{
+  "format_version": "dip-independent-golden-intake-1",
+  "system": "DIP",
+  "status": "pending_independent_review",
+  "production_ready": false,
+  "independent_golden_cases": 0,
+  "candidate_cases": 1775,
+  "cases_sha256": "1a5d01123be75ed43e5c9754706072b90e766fbd77cd8a96e062c47436405814",
+  "sources": [
+    {
+      "file": "61b7c69d006e10e93106.xlsx",
+      "sha256": "5297f71bb27171c7297f79a0fd70d27b6d4da5ac1fcd59edf681f46ab7ba5dbb",
+      "sheets": [
+        {
+          "name": "Sheet1",
+          "header_row": 1,
+          "rows": 763
+        }
+      ]
+    },
+    {
+      "file": "7978bd6399a4dfc5e656.xlsx",
+      "sha256": "2d45f62744169196c1cb05c83e03f41b7be36f38a490b6ef40a8c1372641e2df",
+      "sheets": [
+        {
+          "name": "Sheet1",
+          "header_row": 1,
+          "rows": 1000
+        }
+      ]
+    },
+    {
+      "file": "9ca31c7c01bf386b1832.xlsx",
+      "sha256": "775538dfe768acc35eb2a7654ba2e2cbe12cf1c191f9e9d693d013ccc66f244f",
+      "sheets": [
+        {
+          "name": "TEST_DATA",
+          "header_row": 1,
+          "rows": 6
+        }
+      ]
+    },
+    {
+      "file": "9e2c114b0bc0c0103b4a.xlsx",
+      "sha256": "2e77d9ccaa41c2c0a98d29c4c84b769f122d98fb23d60c216d9de135be2bdb71",
+      "sheets": [
+        {
+          "name": "DRG基本信息",
+          "header_row": 1,
+          "rows": 6
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Expected DIP outcomes are intentionally absent.",
+    "Source workbooks do not constitute independent clinical adjudication.",
+    "No reviewer, semantic approval, license, or release authorization is implied."
+  ]
+}

@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+# Deterministic full exports are generated locally; compact reports remain tracked.
+docs/rule-analysis/*.cells.jsonl
+docs/rule-analysis/audit/rows.jsonl
+docs/rule-analysis/audit/diagnostics.jsonl
+docs/rule-analysis/compile-report.json
+docs/rule-analysis/dip-table-coverage.jsonl
+docs/rule-analysis/dip-eligibility-coverage.jsonl
+docs/rule-analysis/dip-auxiliary-coverage.jsonl
+docs/rule-analysis/dip-auxiliary-profile-summary.json

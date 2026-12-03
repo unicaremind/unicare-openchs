@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchs.local/schemas/drg-execution-plan.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "selection": {"const": "ordered_first_match"},
+    "no_adrg_match": {"enum": ["stop", "continue_mdc"]},
+    "terminal_outcomes": {
+      "type": "object",
+      "propertyNames": {"type": "string", "minLength": 1},
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false,
+        "properties": {
+          "status": {"enum": ["ungrouped", "ambiguous"]},
+          "reason_code": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]*$"}
+        },
+        "required": ["status", "reason_code"]
+      }
+    },
+    "default_predecessor_rule_ids": {
+      "type": "object",
+      "additionalProperties": {"type": "array", "uniqueItems": true,
+        "items": {"type": "string", "minLength": 1}}
+    },
+    "default_drg_rule_ids": {
+      "type": "array", "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    }
+  },
+  "required": ["selection", "no_adrg_match", "default_drg_rule_ids"]
+}

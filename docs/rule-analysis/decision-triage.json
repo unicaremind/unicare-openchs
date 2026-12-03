@@ -1,0 +1,529 @@
+{
+  "status": "pending",
+  "total": 34127,
+  "decision_types": [
+    {
+      "code": "S_CODE_MATCH",
+      "count": 10109,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "一、先期分组": 19,
+        "三、诊断辅助细分-烧伤类病种": 50,
+        "三、诊断辅助细分-结核类病种": 46,
+        "三、诊断辅助细分-肿瘤类病种": 84,
+        "二、并项规则下的核心病种": 1725,
+        "五、不纳入分组的主要诊断": 4742,
+        "六、基层病种": 127,
+        "四、基础规则下的核心病种": 3268,
+        "附表—结核耐药诊断": 48
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "一、先期分组",
+          "row": 4,
+          "cells": [
+            "A4",
+            "B4",
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4"
+          ]
+        },
+        "cell": "D4",
+        "detail": "编码精确/层级匹配及字典版本待确认"
+      }
+    },
+    {
+      "code": "S_ELIGIBILITY",
+      "count": 8853,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "五、不纳入分组的主要手术操作": 4111,
+        "五、不纳入分组的主要诊断": 4742
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "五、不纳入分组的主要诊断",
+          "row": 4,
+          "cells": [
+            "A4",
+            "B4"
+          ]
+        },
+        "cell": "A4",
+        "detail": "资格判定与先期覆盖关系待确认"
+      }
+    },
+    {
+      "code": "S_CC_EXCLUSION",
+      "count": 8181,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "CC": 7918,
+        "DRG": 263
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "DRG",
+          "row": 18,
+          "cells": [
+            "A18",
+            "B18",
+            "C18",
+            "D18",
+            "E18",
+            "F18"
+          ]
+        },
+        "cell": "C18",
+        "detail": "CC/MCC 排除计算方向与条件待确认"
+      }
+    },
+    {
+      "code": "S_BLANK_PROCEDURE",
+      "count": 3371,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "三、诊断辅助细分-烧伤类病种": 31,
+        "三、诊断辅助细分-结核类病种": 8,
+        "二、并项规则下的核心病种": 1275,
+        "六、基层病种": 97,
+        "四、基础规则下的核心病种": 1960
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 3,
+          "cells": [
+            "A3",
+            "B3",
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "H3"
+          ]
+        },
+        "cell": "G3",
+        "detail": "空操作条件不能默认任意操作或无操作"
+      }
+    },
+    {
+      "code": "S_COMBINATION",
+      "count": 1865,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "一、先期分组": 10,
+        "三、诊断辅助细分-烧伤类病种": 69,
+        "三、诊断辅助细分-结核类病种": 24,
+        "三、诊断辅助细分-肿瘤类病种": 24,
+        "二、并项规则下的核心病种": 1729,
+        "六、基层病种": 7,
+        "四、基础规则下的核心病种": 2
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "一、先期分组",
+          "row": 5,
+          "cells": [
+            "A5",
+            "B5",
+            "C5",
+            "D5",
+            "E5",
+            "F5",
+            "G5"
+          ]
+        },
+        "cell": "F5",
+        "detail": "组合析取/合取的业务解释需审核"
+      }
+    },
+    {
+      "code": "S_EMPTY_RULE",
+      "count": 565,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "ADRG": 25,
+        "DRG": 538,
+        "MDC": 2
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "MDC",
+          "row": 3,
+          "cells": [
+            "A3",
+            "B3",
+            "D3"
+          ]
+        },
+        "cell": "C3",
+        "detail": "空规则是否默认分支尚待确认"
+      }
+    },
+    {
+      "code": "S_RELATED_SCOPE",
+      "count": 471,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "三、诊断辅助细分-烧伤类病种": 2,
+        "三、诊断辅助细分-肿瘤类病种": 42,
+        "二、并项规则下的核心病种": 427
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 44,
+          "cells": [
+            "A44",
+            "B44",
+            "C44",
+            "D44",
+            "E44",
+            "F44",
+            "G44",
+            "H44"
+          ]
+        },
+        "cell": "G44",
+        "detail": "相关操作是否含主要操作及量词待确认"
+      }
+    },
+    {
+      "code": "S_LIST_MEMBERSHIP",
+      "count": 322,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "ADRG": 49,
+        "DRG": 272,
+        "MDC": 1
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "MDC",
+          "row": 5,
+          "cells": [
+            "A5",
+            "B5",
+            "C5",
+            "D5"
+          ]
+        },
+        "cell": "C5",
+        "detail": "列表成员关系的量词及合并语义待确认"
+      }
+    },
+    {
+      "code": "S_PRIMARY_CARE",
+      "count": 127,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "六、基层病种": 127
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "六、基层病种",
+          "row": 3,
+          "cells": [
+            "A3",
+            "B3",
+            "C3"
+          ]
+        },
+        "cell": null,
+        "detail": "基层病种适用范围待确认"
+      }
+    },
+    {
+      "code": "S_FIELD_MAPPING",
+      "count": 102,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "ADRG": 16,
+        "DRG": 83,
+        "MDC": 3
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "MDC",
+          "row": 4,
+          "cells": [
+            "A4",
+            "B4",
+            "C4",
+            "D4"
+          ]
+        },
+        "cell": "C4",
+        "detail": "人口学变量映射和取值口径待确认"
+      }
+    },
+    {
+      "code": "S_RANGE",
+      "count": 61,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "三、诊断辅助细分-结核类病种": 26,
+        "三、诊断辅助细分-肿瘤类病种": 28,
+        "五、不纳入分组的主要手术操作": 7
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "三、诊断辅助细分-肿瘤类病种",
+          "row": 3,
+          "cells": [
+            "A3",
+            "B3",
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3",
+            "H3"
+          ]
+        },
+        "cell": "E3",
+        "detail": "编码范围须按固定字典展开"
+      }
+    },
+    {
+      "code": "S_NOTE",
+      "count": 53,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "一、先期分组": 7,
+        "三、诊断辅助细分-结核类病种": 46
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "一、先期分组",
+          "row": 14,
+          "cells": [
+            "A14",
+            "B14",
+            "C14",
+            "D14",
+            "E14",
+            "F14",
+            "G14",
+            "H14"
+          ]
+        },
+        "cell": "H14",
+        "detail": "文字规则已保留，尚无经验证的语义适配器"
+      }
+    },
+    {
+      "code": "E_MIXED_PRECEDENCE",
+      "count": 23,
+      "severity": "error",
+      "sheets": {
+        "二、并项规则下的核心病种": 23
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "二、并项规则下的核心病种",
+          "row": 34,
+          "cells": [
+            "A34",
+            "B34",
+            "C34",
+            "D34",
+            "E34",
+            "F34",
+            "G34",
+            "H34"
+          ]
+        },
+        "cell": "G34",
+        "detail": "mixed + and | precedence is not established"
+      }
+    },
+    {
+      "code": "S_NO_EXCLUSION",
+      "count": 14,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "CC": 14
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "CC",
+          "row": 7906,
+          "cells": [
+            "A7906",
+            "B7906",
+            "C7906",
+            "D7906"
+          ]
+        },
+        "cell": "C7906",
+        "detail": "排除表的无标记已识别，免排除的业务语义待确认"
+      }
+    },
+    {
+      "code": "S_PAIRED_DIAGNOSIS",
+      "count": 4,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "五、不纳入分组的主要诊断": 4
+      },
+      "example": {
+        "source": {
+          "workbook": "304d49bda67940e89dd9e401b01ae672.xlsx",
+          "sha256": "dec2b17b8f277bec8153d8d8922380e8145ca420dc90758bcb45ad2a98a5dc7d",
+          "sheet": "五、不纳入分组的主要诊断",
+          "row": 155,
+          "cells": [
+            "A155",
+            "B155"
+          ]
+        },
+        "cell": "A155",
+        "detail": "双重诊断编码表示已识别，匹配口径待确认"
+      }
+    },
+    {
+      "code": "S_SENTINEL",
+      "count": 3,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "ADRG": 1,
+        "DRG": 1,
+        "MDC": 1
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "MDC",
+          "row": 29,
+          "cells": [
+            "A29",
+            "D29"
+          ]
+        },
+        "cell": "A29",
+        "detail": "占位组语义待确认"
+      }
+    },
+    {
+      "code": "S_COUNT",
+      "count": 1,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "ADRG": 1
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 260,
+          "cells": [
+            "A260",
+            "B260",
+            "C260",
+            "D260",
+            "E260"
+          ]
+        },
+        "cell": "C260",
+        "detail": "length 的去重及计数口径待确认"
+      }
+    },
+    {
+      "code": "W_NORMALIZED",
+      "count": 1,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "ADRG": 1
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 452,
+          "cells": [
+            "A452",
+            "B452",
+            "C452",
+            "D452",
+            "E452"
+          ]
+        },
+        "cell": "C452",
+        "detail": "仅语法副本清理空白/换行，原值保留"
+      }
+    },
+    {
+      "code": "S_LITERAL_RULE",
+      "count": 1,
+      "severity": "semantic_blocker",
+      "sheets": {
+        "ADRG": 1
+      },
+      "example": {
+        "source": {
+          "workbook": "e8b3d9e98f0a43b0823fe5d31758c891.xlsx",
+          "sha256": "aae8c10f7a5bb5317898c5ef763b7beeec1d7f863da286269d4dc4dd186e2e1f",
+          "sheet": "ADRG",
+          "row": 539,
+          "cells": [
+            "A539",
+            "B539",
+            "C539",
+            "D539",
+            "E539"
+          ]
+        },
+        "cell": "C539",
+        "detail": "源规则为数字常量，默认分支语义待确认"
+      }
+    }
+  ],
+  "recommended_order": [
+    "E_MIXED_PRECEDENCE",
+    "S_EMPTY_RULE",
+    "S_CC_EXCLUSION",
+    "S_CODE_MATCH",
+    "S_FIELD_MAPPING",
+    "S_LIST_MEMBERSHIP",
+    "S_COMBINATION",
+    "S_ELIGIBILITY",
+    "S_PRIMARY_CARE",
+    "S_NOTE"
+  ]
+}

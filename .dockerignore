@@ -1,0 +1,28 @@
+# Backend build context: no frontend, source workbooks, clinical evidence or Git.
+**
+!requirements-runtime.txt
+!scripts/
+!scripts/*.py
+!schemas/
+!schemas/*.json
+!deploy/
+!deploy/api_entrypoint.py
+!deploy/Dockerfile.api
+!LICENSE
+# UniCare-only integration harness (deploy/unicare-integration-manifest.json): not shipped in the API image.
+scripts/check_dip_input_outbox.py
+scripts/check_dip_submission_relay.py
+scripts/check_dip_sync_outbox.py
+scripts/check_dip_worker_rehearsal.py
+scripts/check_nhsa_activity_postgres.py
+scripts/check_nhsa_http_chain.py
+scripts/check_nhsa_temporal.py
+scripts/nhsa_recovery_worker.py
+scripts/nhsa_test_source.py
+scripts/prepare_nhsa_source_snapshot.py
+scripts/run_dip_worker_rehearsal.py
+scripts/run_nhsa_ci.py
+scripts/run_nhsa_recovery_rehearsal.py
+scripts/run_nhsa_test_suite.py
+scripts/submit_dip_business_case.py
+scripts/submit_dip_shadow.py
