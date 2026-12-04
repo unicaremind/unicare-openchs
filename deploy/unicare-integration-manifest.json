@@ -39,7 +39,6 @@
     "tests/workbook_shadow_support.py"
   ],
   "ci": [
-    ".github/workflows/nhsa-test.yml",
     "ops/ci/jenkins/build.sh"
   ]
 }
