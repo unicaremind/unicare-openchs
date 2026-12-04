@@ -37,7 +37,7 @@ DIP [基础与并项表编译](docs/specs/dip-table-compilation.md)已接入编�
 
 DIP 辅助细分、资格和基层表已加入只读审计台账：共 9,157 行逐行核对 XLSX，其中 9,141 条为规则/字典成员行，暂不转为可执行规则。烧伤面积、肿瘤联合治疗、结核耐药、排除状态和基层适用范围仍需独立语义决定。
 
-测试与依赖安装见[可复现检查](docs/specs/validation-and-release.md)，统一使用 `unicare_env`。当前设计采用离线 Python 库与 CLI 优先、随后提供 HTTP 服务；DRG 与 DIP 共享运行时，分别维护业务状态机和规则包。
+测试与依赖安装见[可复现检查](docs/specs/validation-and-release.md)，推荐使用标准 Python 3.11+ 虚拟环境安装 `requirements-runtime.txt` 与 `requirements-dev.txt`；零工作簿快速体验可直接运行 `python3 examples/quickstart.py`。当前设计采用离线 Python 库与 CLI 优先、随后提供 HTTP 服务；DRG 与 DIP 共享运行时，分别维护业务状态机和规则包。
 
 [离线批处理与审核工具](docs/specs/offline-workflows.md)已接入同一包执行链：支持逐行失败隔离、trace 截断、包差异和病例重放，以及绑定包哈希/字典版本的外部期望验证。合成通过率与声明已审核的病例统计分开，报告不会授权生产发布。
 
